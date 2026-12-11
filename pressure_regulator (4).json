@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/pressure_regulator",
+    "top": "datealive:block/machine_top",
+    "bottom": "datealive:block/machine_bottom"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "NCN",
+    "SRS"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "datealive:signal_scrambler",
+    "count": 2
+  }
+}

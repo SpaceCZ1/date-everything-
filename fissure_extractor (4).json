@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/fissure_extractor"
+    },
+    "active=true": {
+      "model": "datealive:block/fissure_extractor_active"
+    }
+  }
+}

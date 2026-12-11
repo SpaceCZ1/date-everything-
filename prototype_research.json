@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:ship_loot",
+  "display": {
+    "icon": {
+      "id": "datealive:research_analyzer"
+    },
+    "title": {
+      "translate": "advancements.datealive.prototype_research.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.prototype_research.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

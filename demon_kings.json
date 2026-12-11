@@ -1,0 +1,21 @@
+{
+  "title": "Demon Kings",
+  "icon": "datealive:crystal_nahemah",
+  "covers": [
+    "datealive:crystal_nahemah",
+    "datealive:crystal_satan",
+    "datealive:crystal_beelzebub",
+    "datealive:crystal_lucifugus"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A Spirit **falls into despair** when she dies while sealed to you, when you die in front of her, or when her affection drops to -50. She becomes a **Demon King**: stronger, angrier, and deaf to you.\n\nSandalphon becomes **Nahemah**, Metatron **Satan**, Rasiel **Beelzebub** and Zafkiel **Lucifugus**. With {cfg:inverse.everySpiritCanInvert} on, the others keep their own Angel but rage as Demon Kings. A player Spirit can [[inverting|invert]] herself."
+    },
+    {
+      "type": "text",
+      "title": "Bringing her back",
+      "text": "1. **Beat her.** She doesn't die the first time: she kneels, broken, for {cfg:inverse.brokenSeconds} seconds.\n\n2. **Talk to her** while she kneels. With {cfg:inverse.goodAnswersNeeded} good answers (more good than bad) you reach her: she comes back to herself, sealed to you again.\n\n3. If your words fail, she gets up and fights. Beat her and try again.\n\n**Strike her while she kneels and she dies for good.**\n\nZafkiel's time reversal brings a Demon King back too."
+    }
+  ]
+}

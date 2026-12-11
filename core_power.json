@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:custom_piece",
+  "display": {
+    "icon": {
+      "id": "datealive:lance_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.core_power.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.core_power.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

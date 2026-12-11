@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SGS",
+    "PCP",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "minecraft:packed_ice"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "result": {
+    "id": "datealive:atmosphere_generator",
+    "count": 1
+  }
+}

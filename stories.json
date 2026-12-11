@@ -1,0 +1,35 @@
+{
+  "title": "Her Story",
+  "icon": "minecraft:written_book",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Some Spirits have a **story** of their own, in five chapters. Each opens as her affection grows (10, 30, 50, 70, 90), {cfg:routes.daysBetween} Minecraft day(s) after the last. Press **Her Story** in the dating menu."
+    },
+    {
+      "type": "text",
+      "title": "Chapters",
+      "text": "A chapter is a few steps: **a scene** (read on, or answer her), **a place** (take her there: she follows you), or **something to bring** (right-click her holding it). Each finished chapter: +{cfg:routes.chapterAffection} affection."
+    },
+    {
+      "type": "text",
+      "title": "Endings",
+      "text": "**Your answers matter.** They change what she says later, and how it ends.\n\n**Sealed:** she trusts you with her power. With a story, [[sealing|sealing]] waits for this ending ({cfg:routes.gateSealing})."
+    },
+    {
+      "type": "text",
+      "title": "Other endings",
+      "text": "**Just friends:** ask her again in {cfg:routes.retryDays} days, and live her last chapter again.\n\n**She leaves**, for good. Betray her at the very end and she **inverts** into a [[demon_kings|Demon King]]: bring her back, and the last chapter waits."
+    },
+    {
+      "type": "text",
+      "title": "The stories",
+      "text": "Sandalphon's \"The Empty Throne\", Zadkiel's \"Thaw\", Camael's \"Embers\", Zafkiel's \"Borrowed Time\", Raphael's \"Two Winds\", Gabriel's \"Encore\", Haniel's \"Mirror Image\", Metatron's \"The Last Light\" and Rasiel's \"The Unwritten Page\"."
+    },
+    {
+      "type": "text",
+      "title": "Her voice",
+      "text": "Whoever holds that Angel lives it, under her own name. With an AI set up, she says her lines in her own words ({cfg:routes.aiVoice}). Her story is with the first player who starts it. Other Spirits seal at 100 affection, as before."
+    }
+  ]
+}

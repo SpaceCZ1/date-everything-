@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "DATEALIVE_SPIRIT_WEAPON",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "datealive/SpiritWeaponThirdPerson",
+        "field": "ARM_POSE"
+      }
+    }
+  ]
+}

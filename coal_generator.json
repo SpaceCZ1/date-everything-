@@ -1,0 +1,19 @@
+{
+  "title": "Coal Generator",
+  "icon": "datealive:coal_generator_block",
+  "covers": [
+    "datealive:coal_generator_block"
+  ],
+  "pages": [
+    {
+      "type": "recipe",
+      "id": "datealive:coal_generator_block",
+      "text": "Your first power: it burns coal and charcoal into FE for the machines beside it."
+    },
+    {
+      "type": "text",
+      "title": "Power",
+      "text": "Every machine that runs on power takes FE from cables, the blocks beside it, or other mods' generators. When you outgrow coal, see [[solar|solar and geothermal]]."
+    }
+  ]
+}

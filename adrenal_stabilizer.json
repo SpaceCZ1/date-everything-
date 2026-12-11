@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "NCN",
+    " Y "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:blaze_powder"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Y": {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  },
+  "result": {
+    "id": "datealive:adrenal_stabilizer",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Realizer Weapons",
+  "icon": "datealive:ast_laser_rifle",
+  "covers": [
+    "datealive:ast_laser_rifle",
+    "datealive:ast_missile_launcher",
+    "datealive:laser_blade",
+    "datealive:cr_sniper_rifle",
+    "datealive:cr_heavy_blaster"
+  ],
+  "pages": [
+    {
+      "type": "items",
+      "title": "From the Fabricator",
+      "items": [
+        "datealive:ast_laser_rifle",
+        "datealive:ast_missile_launcher",
+        "datealive:laser_blade",
+        "datealive:cr_sniper_rifle",
+        "datealive:cr_heavy_blaster"
+      ],
+      "text": "The **Laser Rifle**, the **Anti-Spirit Missile Launcher** and the **Laser Blade** are tier I. The **Sniper Rifle** needs a tier II blueprint, the **Heavy Blaster** tier III.\n\nEach heats with every shot and locks out at the top. Firepower ranks and Overclock raise the damage, Heat Sinks cool them faster. A [[workshop|Prototype Workshop]] builds weapons of your own design."
+    }
+  ]
+}

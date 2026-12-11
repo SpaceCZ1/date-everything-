@@ -1,0 +1,24 @@
+{
+  "title": "Living in Orbit",
+  "icon": "datealive:atmosphere_generator",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:atmosphere_generator"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Vacuum:** in the open your air bar runs out, then you take damage through any armor. Air comes from:\n\na **shuttle**; a **sealed room** with an **Atmosphere Generator** (ice and FE; its window says where a room leaks); a [[base_defense|Territory Shield's]] dome; a Wizard's own **Territory** (it costs strength and heat; allies close by share it); or a transformed Spirit's **astral dress** (a little Reiryoku now and then; a torn one does nothing).\n\n**Low gravity:** {cfg:orbit.gravity.gravityPercent}% gravity, softer falls, much stronger knockback; drops and arrows drift."
+    },
+    {
+      "type": "text",
+      "title": "Solar flares",
+      "text": "Every {cfg:orbit.flares.minMinutes} to {cfg:orbit.flares.maxMinutes} minutes: a yellow warning bar, then {cfg:orbit.flares.flareSeconds} seconds that burn anyone in the open. Rock shades you; domes, Territory and shuttles take it instead. Solar panels in orbit make {cfg:orbit.flares.solarPercent}%.\n\nGamerules: //orbitVacuum//, //orbitLowGravity//, //solarFlares//."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:atmosphere_generator"
+    }
+  ]
+}

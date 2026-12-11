@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "datealive:block/blueprint_restorer_front",
+    "side": "datealive:block/blueprint_restorer_side",
+    "top": "datealive:block/blueprint_restorer_top"
+  }
+}

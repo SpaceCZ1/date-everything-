@@ -1,0 +1,8 @@
+{
+  "feature": "datealive:geysers",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

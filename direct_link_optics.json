@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "NCN",
+    " Y "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:ender_eye"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Y": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "id": "datealive:direct_link_optics",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "datealive:block/advanced_battery_cell"
+    }
+  }
+}

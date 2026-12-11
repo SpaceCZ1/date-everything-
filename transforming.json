@@ -1,0 +1,10 @@
+{
+  "title": "Transforming",
+  "icon": "minecraft:amethyst_shard",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Transform** from the hub of the quick wheel ({key:datealive.ability_menu}), or with {key:datealive.transform}. You put on your [[astral_dress|astral dress]], and your skills come out.\n\nTransforming and casting raise the [[ast|AST alert]]. Being transformed costs a little Reiryoku a minute for the dress. Detransform the same way.\n\n**Your skills** sit around the quick wheel. Bind one to {key:datealive.execute} or {key:datealive.execute2} with a left or right click, and cast it with that key. {key:datealive.dodge} dodges."
+    }
+  ]
+}

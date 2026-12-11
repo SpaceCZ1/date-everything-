@@ -1,0 +1,61 @@
+{
+  "title": "Monocrystal Cyberware",
+  "icon": "datealive:lattice_cortex",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:lattice_cortex",
+    "datealive:monocrystal_optics",
+    "datealive:crystal_heart",
+    "datealive:vacuum_lungs",
+    "datealive:lattice_spine",
+    "datealive:monocrystal_edge",
+    "datealive:zero_g_legs",
+    "datealive:crystal_skin",
+    "datealive:oracle_jack",
+    "datealive:vector_legs",
+    "datealive:resonance_heart",
+    "datealive:phase_skin",
+    "datealive:refined_cortex_overclock",
+    "datealive:refined_synaptic_dampener",
+    "datealive:refined_direct_link_optics",
+    "datealive:refined_adrenal_stabilizer",
+    "datealive:refined_reinforced_lungs",
+    "datealive:refined_spinal_interface",
+    "datealive:refined_neural_shunt",
+    "datealive:refined_myomer_fibers",
+    "datealive:refined_realizer_grip",
+    "datealive:refined_kinetic_legs",
+    "datealive:refined_subdermal_weave"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "The Zero-G Foundry's **Implants** page (in orbit) makes 23 more implants, installed at the Surgery Station as usual.\n\n**The Monocrystal tier:** one for each slot, strong, load 5, each with a drawback. Vacuum Lungs make air last far longer in orbit; Zero-G Legs ignore orbit's knockback; Monocrystal Optics see in the dark.\n\n**The special ones** need a DEM Data Core: the **Oracle Jack** (Neural Scan), the **Vector Legs** (Zero-G Dash) and the **Resonance Heart** (Overpulse) put a power on the quick wheel. The **Phase Skin** turns a killing blow aside now and then.\n\n**Refined:** any original implant plus Monocrystal: its good half as strong again, its drawback halved, one more load. Gamerule //implantPowers//."
+    },
+    {
+      "type": "items",
+      "title": "Monocrystal",
+      "items": [
+        "datealive:lattice_cortex",
+        "datealive:monocrystal_optics",
+        "datealive:crystal_heart",
+        "datealive:vacuum_lungs",
+        "datealive:lattice_spine",
+        "datealive:monocrystal_edge",
+        "datealive:zero_g_legs",
+        "datealive:crystal_skin"
+      ]
+    },
+    {
+      "type": "items",
+      "title": "Special",
+      "items": [
+        "datealive:oracle_jack",
+        "datealive:vector_legs",
+        "datealive:resonance_heart",
+        "datealive:phase_skin"
+      ]
+    }
+  ]
+}

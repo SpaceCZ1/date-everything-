@@ -1,0 +1,52 @@
+{
+  "title": "Blueprint Restorer",
+  "icon": "datealive:blueprint_restorer",
+  "covers": [
+    "datealive:blueprint_restorer",
+    "datealive:restorer_frame",
+    "datealive:holo_emitter",
+    "datealive:damaged_blueprint"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "The Restorer",
+      "layers": [
+        [
+          "FFF",
+          "FFF",
+          "FFF"
+        ],
+        [
+          "...",
+          "HCH",
+          "..."
+        ]
+      ],
+      "key": {
+        "F": "datealive:restorer_frame",
+        "C": "datealive:blueprint_restorer",
+        "H": "datealive:holo_emitter",
+        ".": "minecraft:air"
+      },
+      "text": "The console on a 3x3 floor of Restorer Frames, a Holo Emitter on each side."
+    },
+    {
+      "type": "text",
+      "title": "Restoring",
+      "text": "Put in a **damaged blueprint** and press **Restore**. The clock starts: {cfg:restorer.baseSeconds} seconds, plus {cfg:restorer.secondsPerTenDamage} for every 10% of damage.\n\nThe window shows the blueprint's **circuit**. Damaged tiles have an amber frame: click one to turn it. Power runs along lines that meet; a loose line shows dull red. Fix every damaged tile and it finishes at once.\n\nAt {cfg:restorer.minScore}% or more you get a Fabricator Blueprint, its **quality** rolled from your score. Below that, or if you give up, it comes back {cfg:restorer.failureDamage}% more damaged.\n\nIt runs on power: {cfg:restorer.energyPerTick} FE a tick while it works."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:blueprint_restorer"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:restorer_frame"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:holo_emitter"
+    }
+  ]
+}

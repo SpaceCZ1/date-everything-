@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "datealive:block/workshop_controller_front",
+    "side": "datealive:block/workshop_controller_side",
+    "top": "datealive:block/workshop_controller_top"
+  }
+}

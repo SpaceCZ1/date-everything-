@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "datealive:config",
+      "option": "formulaCraftingRecipe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DOD",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "O": {
+      "item": "datealive:spirit_ore"
+    }
+  },
+  "result": {
+    "id": "datealive:spirit_formula",
+    "count": 1
+  }
+}

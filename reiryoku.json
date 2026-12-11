@@ -1,0 +1,10 @@
+{
+  "title": "Reiryoku and Overdraw",
+  "icon": "datealive:reiryoku_container",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Reiryoku** is a Spirit's power, shown by the bar above your hotbar. Skills cost it, and it comes back over time. At level 1 you have {cfg:progression.leveling.startReiryokuPercent}% of your Spirit's Reiryoku; it grows to all of it at level {cfg:progression.leveling.fullReiryokuLevel}.\n\n**Overdraw:** with too little, you can still cast. All your Reiryoku goes, plus some health for what you were short, and you gain **Spiritual Instability**. It's refused if it would leave you nearly dead, or at 100% instability.\n\nInstability fades a little every second once you stop. **From {cfg:progression.overdraw.shockwaveThreshold}%**, small spacequake shockwaves go off around you: they hurt everything near, you a little, and can leave a small crater (never chests or machines).\n\n**With Tensura: Reincarnated,** your Reiryoku is Tensura's magicules: see [[tensura|Tensura]]."
+    }
+  ]
+}

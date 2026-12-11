@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "datealive:item/refined_adrenal_stabilizer"
+  }
+}

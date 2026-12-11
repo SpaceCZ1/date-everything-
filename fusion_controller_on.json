@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "datealive:block/fusion_controller_front_on",
+    "side": "datealive:block/reactor_casing",
+    "top": "datealive:block/reactor_casing"
+  }
+}

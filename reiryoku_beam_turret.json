@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ACA",
+    "PLP",
+    "SSS"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "P": {
+      "item": "datealive:bandersnatch_plating"
+    },
+    "L": {
+      "item": "datealive:ast_laser_rifle"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "datealive:reiryoku_beam_turret",
+    "count": 1
+  }
+}

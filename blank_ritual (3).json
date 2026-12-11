@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/blank_ritual"
+    },
+    "active=true": {
+      "model": "datealive:block/blank_ritual_active"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WGW",
+    "SKS",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "datealive:bunker_wall"
+    },
+    "G": {
+      "item": "datealive:bunker_glass"
+    },
+    "S": {
+      "item": "datealive:steel_block"
+    },
+    "K": {
+      "item": "datealive:small_bunker_kit"
+    }
+  },
+  "result": {
+    "id": "datealive:medium_bunker_kit",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "DEM's Hidden Lunar Ark",
+  "icon": "minecraft:end_crystal",
+  "unlock": "datealive:moon_landing",
+  "hint": "Land on the Moon.",
+  "pages": [
+    {
+      "type": "text",
+      "text": "One huge base in one giant crater, about {cfg:moon.lunarArk.distance} blocks from the Moon's middle: a domed hall, two hangars, a spire with a red light.\n\nIts throne isn't empty. See [[westcott|Isaac Westcott]]."
+    }
+  ]
+}

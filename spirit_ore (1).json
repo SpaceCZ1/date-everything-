@@ -1,0 +1,13 @@
+{
+  "title": "Spirit Ore",
+  "icon": "datealive:spirit_ore",
+  "covers": [
+    "datealive:spirit_ore"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A deep ore full of a Spirit's power. It hides in deepslate, from y 0 down to the bottom of the world, a few small veins a chunk. It needs a **diamond pickaxe**, and it's tough.\n\nIt goes into the [[resonance|Resonance altar]], the Shelter, the [[formula_lab|Formula Lab's]] research, the Mana Reactor and the best blueprints."
+    }
+  ]
+}

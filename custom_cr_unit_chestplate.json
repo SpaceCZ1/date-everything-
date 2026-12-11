@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "datealive:item/custom_cr_unit_chestplate",
+    "layer1": "datealive:item/custom_cr_unit_chestplate_trim",
+    "layer2": "datealive:item/custom_cr_unit_chestplate_glow"
+  }
+}

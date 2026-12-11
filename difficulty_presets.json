@@ -1,0 +1,20 @@
+{
+  "title": "Difficulty Presets",
+  "icon": "minecraft:iron_sword",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Four presets: **Story**, **Normal**, **Hard** and **Nightmare**. Now: **{cfg:difficulty.preset}**.\n\nA preset is a layer on top: no other setting changes. Each category gets the preset's share of what its own settings say, so Normal changes nothing.\n\nOperators pick one with **/datealive difficulty** or on the [[settings_screen|settings screen]]."
+    },
+    {
+      "type": "text",
+      "title": "The shares",
+      "text": "**Story:** enemy health 70%, enemy damage 60%, skill costs and recharge 75%, affection and experience gained 150%, AST & DEM attention 60%, space hazards 50%.\n\n**Hard:** 150, 140, 115, 110, 85, 85, 130 and 140% (in that order).\n\n**Nightmare:** 250, 200, 130, 125, 70, 70, 170 and 200%."
+    },
+    {
+      "type": "text",
+      "title": "Your adjustments",
+      "text": "Each category also has its own adjustment (in //[difficulty]//): 100 keeps the preset's share, 200 doubles it. Hard with an enemy health adjustment of 80 gives enemies 120% health. Now: enemy health {cfg:difficulty.enemyHealth}%, enemy damage {cfg:difficulty.enemyDamage}%. The result stays between 10% and 1000%.\n\n**Enemies** are the AST, DEM's units, Westcott and Spirits who aren't sealed to anyone. Those already about change at once and stay as hurt as they were. Affection that's lost stays as it is."
+    }
+  ]
+}

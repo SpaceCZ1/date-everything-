@@ -1,0 +1,33 @@
+{
+  "title": "RTGs, Pylons and Relays",
+  "icon": "datealive:military_rtg",
+  "covers": [
+    "datealive:military_rtg",
+    "datealive:rtg_core",
+    "datealive:isotope_capsule",
+    "datealive:perimeter_pylon",
+    "datealive:orbital_relay"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Military RTG:** a Sealed RTG Core (from an **Isotope Capsule** off a [[dem_ships|DEM wreck's]] Ship Core) gives {cfg:power.rtg.output} FE a tick, forever, from the moment it's placed. Not enough for a base; just right for an outpost.\n\n**Territory Perimeter Pylons** link to powered pylons within {cfg:power.pylons.linkRange} blocks and raise a crackling wall between them that monsters can't cross. Players, animals and villagers pass freely.\n\n**Orbital Relays** send power without cables, through DEM's old satellites: one **Sending**, others **Receiving** on the same channel (your own). {cfg:power.relays.lossPercent}% is lost on the way. They need the sky."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:rtg_core"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:military_rtg"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:perimeter_pylon"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:orbital_relay"
+    }
+  ]
+}

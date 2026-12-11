@@ -1,0 +1,19 @@
+{
+  "title": "Purification Seal",
+  "icon": "datealive:purification_seal",
+  "covers": [
+    "datealive:purification_seal"
+  ],
+  "pages": [
+    {
+      "type": "recipe",
+      "id": "datealive:purification_seal",
+      "text": "Detransform, then use it to give up your Sephira crystal and become human again."
+    },
+    {
+      "type": "text",
+      "title": "Becoming human",
+      "text": "Everything the crystal gave goes: skills, flight, Reiryoku, a Resonance partner too.\n\nIn survival the crystal is lost and the seal used up; you can take another crystal later. In creative the crystal comes back."
+    }
+  ]
+}

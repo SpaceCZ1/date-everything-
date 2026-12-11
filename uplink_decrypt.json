@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:uplink_array",
+  "display": {
+    "icon": {
+      "id": "datealive:dem_data_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.uplink_decrypt.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.uplink_decrypt.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

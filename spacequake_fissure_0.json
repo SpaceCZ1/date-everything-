@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "datealive:block/spacequake_fissure_top_0",
+    "bottom": "datealive:block/spacequake_fissure_bottom",
+    "side": "datealive:block/spacequake_fissure_side_0"
+  }
+}

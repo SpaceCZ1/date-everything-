@@ -1,0 +1,73 @@
+{
+  "title": "Prototype Workshop",
+  "icon": "datealive:workshop_controller",
+  "covers": [
+    "datealive:workshop_controller",
+    "datealive:workshop_plating",
+    "datealive:prototype_assembler",
+    "datealive:research_analyzer",
+    "datealive:capacitor_bank",
+    "datealive:fusion_forge",
+    "datealive:prototype_weapon",
+    "datealive:prototype_module",
+    "datealive:prototype_schematic"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "One way to build it",
+      "check": "workshop",
+      "layers": [
+        [
+          "PPPP",
+          "PPPP",
+          "PPPP"
+        ],
+        [
+          "A.RB",
+          "....",
+          "F.W."
+        ]
+      ],
+      "key": {
+        "P": "datealive:workshop_plating",
+        "W": "datealive:workshop_controller",
+        "A": "datealive:prototype_assembler",
+        "R": "datealive:research_analyzer",
+        "B": "datealive:capacitor_bank",
+        "F": "datealive:fusion_forge",
+        ".": "minecraft:air"
+      },
+      "text": "A rectangle of Workshop Plating, 3x3 to 9x9, the controller on it, and modules anywhere else on it. Up to four of each kind count."
+    },
+    {
+      "type": "text",
+      "title": "What it does",
+      "text": "**Prototype Assembler:** builds prototypes. **Research Analyzer:** runs research tests. **Capacitor Bank:** holds more power. **Fusion Forge:** needed for the five Forge parts.\n\n**Your own gear:** a weapon from a core, an emitter, a frame and cooling; a CR-Unit module from a core, a regulator and a conduit. 20 parts in all.\n\n**Research:** 6 parts are known; the other 14 each hide a **code** of four elements. Build a guess and **Test** it: a green peg for each element right and in place, a yellow one for right but elsewhere. **DEM logbooks** from wrecks give true clues."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:workshop_controller"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:workshop_plating"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:prototype_assembler"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:research_analyzer"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:capacitor_bank"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fusion_forge"
+    }
+  ]
+}

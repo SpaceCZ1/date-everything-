@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "line": "datealive:block/copper_cable",
+    "particle": "datealive:block/copper_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        5,
+        0
+      ],
+      "to": [
+        11,
+        11,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#line",
+          "uv": [
+            5,
+            5,
+            11,
+            11
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#line",
+          "uv": [
+            0,
+            5,
+            5,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#line",
+          "uv": [
+            0,
+            5,
+            5,
+            11
+          ]
+        },
+        "up": {
+          "texture": "#line",
+          "uv": [
+            5,
+            0,
+            11,
+            5
+          ]
+        },
+        "down": {
+          "texture": "#line",
+          "uv": [
+            5,
+            0,
+            11,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}

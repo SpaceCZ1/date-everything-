@@ -1,0 +1,13 @@
+{
+  "title": "Fissures",
+  "icon": "datealive:spacequake_fissure",
+  "covers": [
+    "datealive:spacequake_fissure"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Rare glowing cracks on the surface, about one chunk in {cfg:fissures.rarity} (new chunks only). They leak raw **Reiryoku**: each holds {cfg:fissures.capacityMin} to {cfg:fissures.capacityMax} and refills {cfg:fissures.rechargePerDay} a day, loaded or not. A full one glows purple at night with wisps rising; a nearly empty one goes dark.\n\nRight-click one to see how much it holds. They can't be broken.\n\n**Finding them:** the **Crystal Radar** reports the nearest fissure, and a Wizard's **Reiryoku Scanner** marks them on its compass in violet. A spacequake sometimes leaves a new one ({cfg:spacequakes.fissureChance}%)."
+    }
+  ]
+}

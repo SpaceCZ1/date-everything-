@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BCB",
+    "AHA",
+    "BCB"
+  ],
+  "key": {
+    "B": {
+      "item": "datealive:steel_block"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "A": {
+      "item": "minecraft:amethyst_block"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "result": {
+    "id": "datealive:fissure_extractor",
+    "count": 1
+  }
+}

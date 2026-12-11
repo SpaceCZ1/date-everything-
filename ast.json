@@ -1,0 +1,33 @@
+{
+  "title": "The AST",
+  "icon": "datealive:ast_radio",
+  "covers": [
+    "datealive:ast_radio",
+    "datealive:ast_radar_block"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Every Spirit and Shido has an **AST alert**, shown in the [[journal|Journal]]. Transforming, using powers, sealing, being near a spacequake and killing AST soldiers raise it; it drops {cfg:ast.decayPerMinute} a minute.\n\n**Raids:** at {cfg:ast.raidThreshold}%, with a sealed Spirit near you, the AST warn you over the radio, and 30 seconds later a strike team drops on her. Beat them all and she's grateful (and you salvage steel); hold out {cfg:ast.raidMinutes} minutes and they give up. If she falls, she falls into despair. At least {cfg:ast.raidCooldownMinutes} minutes pass between raids. Wizards aren't raided."
+    },
+    {
+      "type": "text",
+      "title": "The squads",
+      "text": "**Captain** leads and calls backup once. **Sniper** keeps high and far: a red line and a tone before each shot. **Bombardier** fires a volley of missiles only while the target stands still: keep moving. **Vanguard** charges in with a blade. Elites (gold names) carry Realizer shields.\n\nEvery shot is warned first. If the Captain dies, the rest may panic."
+    },
+    {
+      "type": "text",
+      "title": "Capture and camps",
+      "text": "With {cfg:ast.capture} on, a raid's target who drops low gets a **containment field**: break it in 10 seconds by hitting it, or she's taken to an **AST camp** 300 to 500 blocks away. A radio intercept gives the coordinates, and the Journal shows them.\n\nThe camp is a cell of iron bars with an **AST Radar Array** on its roof as the lock, and guards. Break the lock to set her free."
+    },
+    {
+      "type": "text",
+      "title": "AST Radio",
+      "text": "The **AST Radio** hires AST mercenaries: ten emeralds and a drop pod lands beside you. It won't work while you're transformed."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:ast_radio"
+    }
+  ]
+}

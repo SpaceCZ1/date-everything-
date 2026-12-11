@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "datealive:block/blueprint_restorer"
+    },
+    "facing=east": {
+      "model": "datealive:block/blueprint_restorer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "datealive:block/blueprint_restorer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "datealive:block/blueprint_restorer",
+      "y": 270
+    }
+  }
+}

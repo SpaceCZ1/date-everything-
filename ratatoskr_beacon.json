@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " L ",
+    "MCM",
+    "RRR"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:end_rod"
+    },
+    "M": {
+      "item": "datealive:monocrystal_shard"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "R": {
+      "item": "datealive:realizite_ingot"
+    }
+  },
+  "result": {
+    "id": "datealive:ratatoskr_beacon",
+    "count": 1
+  }
+}

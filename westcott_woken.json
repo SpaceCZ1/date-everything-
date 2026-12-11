@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:lunar_ark",
+  "display": {
+    "icon": {
+      "id": "datealive:westcott_beelzebub"
+    },
+    "title": {
+      "translate": "advancements.datealive.westcott_woken.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.westcott_woken.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

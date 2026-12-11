@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PGP",
+    "DCD",
+    "PGP"
+  ],
+  "key": {
+    "P": {
+      "item": "datealive:solar_panel"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    }
+  },
+  "result": {
+    "id": "datealive:advanced_solar_panel",
+    "count": 1
+  }
+}

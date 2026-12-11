@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:rtg",
+  "display": {
+    "icon": {
+      "id": "datealive:orbital_relay"
+    },
+    "title": {
+      "translate": "advancements.datealive.orbital_relay.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.orbital_relay.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

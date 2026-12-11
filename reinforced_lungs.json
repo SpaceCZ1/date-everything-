@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "NCN",
+    " Y "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Y": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "result": {
+    "id": "datealive:reinforced_lungs",
+    "count": 1
+  }
+}

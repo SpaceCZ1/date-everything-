@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ACA",
+    "MRM",
+    "ASA"
+  ],
+  "key": {
+    "A": {
+      "item": "datealive:adeptus_grade_alloy"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "M": {
+      "item": "datealive:monocrystal_shard"
+    },
+    "R": {
+      "item": "datealive:condensed_reiryoku_cell"
+    },
+    "S": {
+      "item": "datealive:steel_block"
+    }
+  },
+  "result": {
+    "id": "datealive:zero_g_foundry",
+    "count": 1
+  }
+}

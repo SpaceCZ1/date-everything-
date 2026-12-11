@@ -1,0 +1,23 @@
+{
+  "parent": "datealive:item/greatsword",
+  "overrides": [
+    {
+      "predicate": {
+        "datealive:charge": 0.01
+      },
+      "model": "datealive:item/sandalphon_sword_charge_1"
+    },
+    {
+      "predicate": {
+        "datealive:charge": 0.5
+      },
+      "model": "datealive:item/sandalphon_sword_charge_2"
+    },
+    {
+      "predicate": {
+        "datealive:charge": 1.0
+      },
+      "model": "datealive:item/sandalphon_sword_charge_3"
+    }
+  ]
+}

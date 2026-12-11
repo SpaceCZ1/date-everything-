@@ -1,0 +1,27 @@
+{
+  "title": "Angel Weapons",
+  "icon": "datealive:sandalphon_sword",
+  "covers": [
+    "datealive:sandalphon_sword",
+    "datealive:zafkiel_pistol",
+    "datealive:zafkiel_musket",
+    "datealive:camael_halberd",
+    "datealive:michael_halberd",
+    "datealive:michael_key",
+    "datealive:nahemah_sword",
+    "datealive:lucifugus_saber",
+    "datealive:raphael_lance",
+    "datealive:yoshinon_puppet"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Many Spirits summon a weapon with their first skill.\n\n**Blades** (Sandalphon, Camael's and Michael's halberds, Nahemah's sword, Lucifugus's saber) swing in a heavy three-hit combo. Attack again as one swing finishes and the next flows on. The blow lands on what's under your crosshair when the swing gets there.\n\n**Sandalphon** charges: hold use until the chime (one second), then let go for the Energy Slash, a crescent that cuts through everything in its path (and the ground, with {cfg:sandalphon.breakTerrain} on).\n\n**Zafkiel's guns:** sneak to aim. They kick, and sway as you turn."
+    },
+    {
+      "type": "text",
+      "title": "Rides and cannons",
+      "text": "**Michael's Key** and **Raphael's lance** thrust. The Key turns like a key in a lock; the lance blows a spiral of wind.\n\n**Yoshinon:** use the puppet and it grows into Zadkiel, a giant frost rabbit you ride. Attack for a freezing claw, use for frost breath, hold jump for a big hop. Riding costs Reiryoku every second; sneak to get off.\n\n**Metatron and Satan** summon six floating cannons that fight beside you; Cannon Auto-Fire on the wheel switches their own shooting."
+    }
+  ]
+}

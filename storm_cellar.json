@@ -1,0 +1,104 @@
+{
+ "name": "Storm Cellar",
+ "description": "A cellar dug under your feet, down a wide stairway behind an iron door. Room for a few, and their things.",
+ "kind": "underground",
+ "tier": 1,
+ "integrity": 900,
+ "ground": 5,
+ "anchor": [
+  3,
+  10
+ ],
+ "palette": {
+  "#": "datealive:bunker_wall",
+  "C": "datealive:spacequake_shelter",
+  "l": "minecraft:lantern[hanging=false]",
+  "D": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "d": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+  "p": "minecraft:heavy_weighted_pressure_plate",
+  "s": "minecraft:stone_brick_stairs[facing=south,half=bottom,shape=straight]",
+  "c": "minecraft:chest[facing=south]",
+  "r": "minecraft:barrel[facing=up]",
+  "t": "minecraft:crafting_table"
+ },
+ "layers": [
+  [
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   " ##### ",
+   " ##### ",
+   " ##### ",
+   " ##### ",
+   " ##### "
+  ],
+  [
+   "#######",
+   "#C..rl#",
+   "#.....#",
+   "#.....#",
+   "#t.p.c#",
+   "###D###",
+   " #.p.# ",
+   " #sss# ",
+   " ##### ",
+   " ##### ",
+   " ##### "
+  ],
+  [
+   "#######",
+   "#.....#",
+   "#.....#",
+   "#.....#",
+   "#.....#",
+   "###d###",
+   " #...# ",
+   " #...# ",
+   " #sss# ",
+   " ##### ",
+   " ##### "
+  ],
+  [
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   " #...# ",
+   " #...# ",
+   " #...# ",
+   " #sss# ",
+   " ##### "
+  ],
+  [
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   " ##### ",
+   " ##### ",
+   " #...# ",
+   " #...# ",
+   " #...# ",
+   " #sss# "
+  ],
+  [
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       ",
+   "       "
+  ]
+ ]
+}

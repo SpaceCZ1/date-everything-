@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "output=false": {
+      "model": "datealive:block/battery_port_in"
+    },
+    "output=true": {
+      "model": "datealive:block/battery_port_out"
+    }
+  }
+}

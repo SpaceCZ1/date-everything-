@@ -1,0 +1,37 @@
+{
+  "title": "Base Defense",
+  "icon": "datealive:territory_shield",
+  "covers": [
+    "datealive:territory_shield",
+    "datealive:territory_amplifier",
+    "datealive:reiryoku_beam_turret",
+    "datealive:reiryoku_pulse_turret",
+    "datealive:reiryoku_conduit"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Territory Shield Generator:** an FE-powered dome, radius {cfg:dem.shield.minRadius} to {cfg:dem.shield.maxRadius}. It throws DEM's units out and stops their shots; they have to wear it down from outside. Its upkeep grows with its size. Each **Territory Amplifier** in its slots adds {cfg:dem.shield.amplifierPercent}% strength.\n\n**Reiryoku Beam Turret:** range {cfg:dem.turrets.beamRange}, one strong beam a second, DEM's units first.\n\n**Reiryoku Pulse Turret:** hits everything within {cfg:dem.turrets.pulseRange} blocks.\n\nTurrets burn **Reiryoku**: a Reiryoku Container in their slot, or **Reiryoku Conduits** running from your [[extractor|Fissure Extractors]] or containers."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:territory_shield"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:territory_amplifier"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reiryoku_beam_turret"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reiryoku_pulse_turret"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reiryoku_conduit"
+    }
+  ]
+}

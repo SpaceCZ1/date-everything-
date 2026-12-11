@@ -1,0 +1,10 @@
+{
+  "title": "Spirit Journal",
+  "icon": "minecraft:book",
+  "pages": [
+    {
+      "type": "text",
+      "text": "The **Spirit Journal** (quick wheel: Journal, or {key:datealive.journal}) lists every Spirit you've met, sealed ones first: her personality and power, status (wild, sealed, rogue, Demon King, held by the AST), affection, where she was last seen, your talks, gifts, dates, and what she remembers about you.\n\nAt the top: your **AST alert** and your [[dem_threat|DEM Threat]] stars.\n\n**Summon** brings a Spirit sealed to you from anywhere, any dimension. Each has a {cfg:summon.cooldownSeconds}-second wait.\n\nWith a [[spirit_bed|Spirit Bed]], the Journal shows her home and jobs: click a job to switch it, and **Send home** sends her back."
+    }
+  ]
+}

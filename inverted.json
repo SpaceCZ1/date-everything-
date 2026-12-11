@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:transform",
+  "display": {
+    "icon": {
+      "id": "datealive:crystal_lucifugus"
+    },
+    "title": {
+      "translate": "advancements.datealive.inverted.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.inverted.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

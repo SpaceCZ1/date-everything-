@@ -1,0 +1,10 @@
+{
+  "title": "Operator Commands",
+  "icon": "minecraft:command_block",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**/spirit** info, level, xp, points, reset, calm: a Spirit's progression.\n\n**/wizard** info, license, resign, level, xp, points, reset, cool: a Wizard's.\n\n**/implants** strain, install, remove, clear: implants and Neural Strain.\n\n**/demthreat** set, raid, end, clear: DEM Threat and raids.\n\n**/westcott** forget, gifts: who has beaten Westcott, and their gifts.\n\n**/datealive** settings, config, difficulty, compat: the [[settings_screen|settings]], the [[difficulty_presets|difficulty]] and [[other_mods|other mods]].\n\nAll of them need operator rights, except /datealive settings: anyone can look."
+    }
+  ]
+}

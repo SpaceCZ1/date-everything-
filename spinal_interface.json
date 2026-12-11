@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "NCN",
+    " Y "
+  ],
+  "key": {
+    "X": {
+      "item": "datealive:adeptus_insignia"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Y": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "id": "datealive:spinal_interface",
+    "count": 1
+  }
+}

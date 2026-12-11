@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:dem_noticed",
+  "display": {
+    "icon": {
+      "id": "datealive:base_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.dem_raid_won.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.dem_raid_won.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "side": "datealive:block/turret_base_side",
+    "top": "datealive:block/turret_base_top",
+    "particle": "datealive:block/turret_base_side",
+    "white": "datealive:block/shield_emitter_on",
+    "crystal": "datealive:block/reiryoku_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side",
+          "uv": [
+            2,
+            13,
+            14,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#side",
+          "uv": [
+            2,
+            13,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            2,
+            13,
+            14,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            2,
+            13,
+            14,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#top",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        3,
+        5.5
+      ],
+      "to": [
+        10.5,
+        7,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side",
+          "uv": [
+            5.5,
+            9,
+            10.5,
+            13
+          ]
+        },
+        "south": {
+          "texture": "#side",
+          "uv": [
+            5.5,
+            9,
+            10.5,
+            13
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            5.5,
+            9,
+            10.5,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            5.5,
+            9,
+            10.5,
+            13
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        },
+        "down": {
+          "texture": "#top",
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        7,
+        4
+      ],
+      "to": [
+        11,
+        12,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#white",
+          "uv": [
+            5,
+            4,
+            11,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#white",
+          "uv": [
+            5,
+            4,
+            11,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#white",
+          "uv": [
+            4,
+            4,
+            11,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#white",
+          "uv": [
+            4,
+            4,
+            11,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            5,
+            4,
+            11,
+            11
+          ]
+        },
+        "down": {
+          "texture": "#top",
+          "uv": [
+            5,
+            4,
+            11,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        12,
+        5.5
+      ],
+      "to": [
+        9.5,
+        13.5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#crystal",
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#crystal",
+          "uv": [
+            6.5,
+            2.5,
+            9.5,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#crystal",
+          "uv": [
+            5.5,
+            2.5,
+            9,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#crystal",
+          "uv": [
+            5.5,
+            2.5,
+            9,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#crystal",
+          "uv": [
+            6.5,
+            5.5,
+            9.5,
+            9
+          ]
+        },
+        "down": {
+          "texture": "#crystal",
+          "uv": [
+            6.5,
+            5.5,
+            9.5,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        8.5,
+        0
+      ],
+      "to": [
+        9,
+        10.5,
+        4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side",
+          "uv": [
+            7,
+            5.5,
+            9,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#side",
+          "uv": [
+            7,
+            5.5,
+            9,
+            7.5
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            0,
+            5.5,
+            4,
+            7.5
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            0,
+            5.5,
+            4,
+            7.5
+          ]
+        },
+        "up": {
+          "texture": "#side",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#side",
+          "uv": [
+            7,
+            0,
+            9,
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  }
+}

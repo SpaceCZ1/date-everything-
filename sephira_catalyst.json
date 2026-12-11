@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:westcott_defeated",
+  "display": {
+    "icon": {
+      "id": "datealive:omnipotent_sephira_catalyst"
+    },
+    "title": {
+      "translate": "advancements.datealive.sephira_catalyst.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.sephira_catalyst.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

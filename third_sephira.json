@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:sephira_catalyst",
+  "display": {
+    "icon": {
+      "id": "datealive:resonance_core_block"
+    },
+    "title": {
+      "translate": "advancements.datealive.third_sephira.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.third_sephira.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

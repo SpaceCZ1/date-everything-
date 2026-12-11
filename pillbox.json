@@ -1,0 +1,64 @@
+{
+ "name": "Pillbox",
+ "description": "A squat concrete box with firing slits on every side. Built in a moment wherever you stand.",
+ "kind": "surface",
+ "tier": 1,
+ "integrity": 1000,
+ "ground": 1,
+ "anchor": [
+  3,
+  7
+ ],
+ "palette": {
+  "#": "datealive:bunker_wall",
+  "G": "datealive:bunker_glass",
+  "C": "datealive:spacequake_shelter",
+  "L": "minecraft:lantern[hanging=true]",
+  "D": "minecraft:iron_door[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "d": "minecraft:iron_door[facing=north,half=upper,hinge=left,open=false,powered=false]",
+  "p": "minecraft:heavy_weighted_pressure_plate",
+  "r": "minecraft:barrel[facing=up]"
+ },
+ "layers": [
+  [
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "  ###  "
+  ],
+  [
+   "#######",
+   "#C...r#",
+   "#.....#",
+   "#.....#",
+   "#.....#",
+   "#..p..#",
+   "###D###",
+   "   p   "
+  ],
+  [
+   "#G#G#G#",
+   "G....LG",
+   "#.....#",
+   "G.....G",
+   "#.....#",
+   "G.....G",
+   "#G#d#G#",
+   "       "
+  ],
+  [
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "#######",
+   "       "
+  ]
+ ]
+}

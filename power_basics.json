@@ -1,0 +1,52 @@
+{
+  "title": "Cables and Batteries",
+  "icon": "datealive:copper_cable",
+  "covers": [
+    "datealive:copper_cable",
+    "datealive:gold_cable",
+    "datealive:superconducting_cable",
+    "datealive:battery_controller",
+    "datealive:battery_cell",
+    "datealive:advanced_battery_cell",
+    "datealive:quantum_battery_cell",
+    "datealive:battery_port"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Cables** carry FE: Copper {cfg:power.cables.copper}, Gold {cfg:power.cables.gold} and Superconducting {cfg:power.cables.superconductor} FE a tick. Joined cables make a network that shares fairly; it moves only as much as its slowest cable.\n\n**A battery bank:** a **Battery Controller** with **Battery Cells** and **Battery Ports** joined to it face to face, in any shape. Cells hold {cfg:power.battery.basicCell}, {cfg:power.battery.advancedCell} and {cfg:power.battery.quantumCell} FE. Ports are input (blue) or output (orange): sneak-right-click to switch.\n\nOne controller per bank. Breaking it loses what's stored."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:copper_cable"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:gold_cable"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:superconducting_cable"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:battery_controller"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:battery_cell"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:advanced_battery_cell"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:quantum_battery_cell"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:battery_port"
+    }
+  ]
+}

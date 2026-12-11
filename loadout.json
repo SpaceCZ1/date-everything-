@@ -1,0 +1,10 @@
+{
+  "title": "Loadout and Heat",
+  "icon": "datealive:module_flight_1",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Loadout** (quick wheel) shows the Wiring Suit you wear: four sockets (Flight, Territory, Overclock, Scanner), a coil slot and a bandwidth bar. A module only goes in if the loadout still fits. After any change the modules are off for a few seconds while the Realizer recalibrates. Modules stay on the suit, so you can hand a configured suit to a friend.\n\n**Heat:** flying, the Territory soaking damage and techniques heat the CR-Unit. **At the top it locks out:** every module stops, your flight cuts out (you drift down slowly), and only Emergency Vent works until it cools.\n\n**Weapons** have their own heat, shown as a bar on the item, and lock out the same way."
+    }
+  ]
+}

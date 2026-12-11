@@ -1,0 +1,10 @@
+{
+  "title": "Surviving a Spacequake",
+  "icon": "minecraft:clock",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Everyone near a coming spacequake gets a red **countdown bar**: the time, the distance and the direction. Inside the blast zone it says **GET TO A SHELTER**. The air tears with purple light in the last 30 seconds.\n\nThe blast carves a crater and hurts everything in it, except what's inside a shelter's protection: the crater stops at its walls.\n\nGamerule //spacequakeCraters// off: no craters (the blast still hurts). //spacequakeRituals// off: no rituals."
+    }
+  ]
+}

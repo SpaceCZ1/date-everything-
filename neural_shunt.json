@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "NCN",
+    " Y "
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "N": {
+      "item": "datealive:nibelcol_fragment"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Y": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "id": "datealive:neural_shunt",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.astral_dress.idle": {
+   "animation_length": 1.0,
+   "loop": true,
+   "bones": {
+    "armorBody": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

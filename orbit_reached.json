@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:shuttle_built",
+  "display": {
+    "icon": {
+      "id": "datealive:condensed_reiryoku_cell"
+    },
+    "title": {
+      "translate": "advancements.datealive.orbit_reached.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.orbit_reached.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

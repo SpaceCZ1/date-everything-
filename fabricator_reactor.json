@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SDS",
+    "COC",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "O": {
+      "item": "datealive:spirit_ore"
+    }
+  },
+  "result": {
+    "id": "datealive:fabricator_reactor",
+    "count": 1
+  }
+}

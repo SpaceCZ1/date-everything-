@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:prototype_research",
+  "display": {
+    "icon": {
+      "id": "datealive:prototype_weapon"
+    },
+    "title": {
+      "translate": "advancements.datealive.prototype_built.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.prototype_built.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

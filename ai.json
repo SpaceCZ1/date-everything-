@@ -1,0 +1,10 @@
+{
+  "title": "AI Conversations",
+  "icon": "minecraft:written_book",
+  "pages": [
+    {
+      "type": "text",
+      "text": "With an AI provider set, Spirits answer what you type in their own voice, comment on the world in their own words, and remember notes about you. Without one, they use written lines.\n\nThe server's operator sets it up in the **common** file (datealive-common.toml): //provider// (CLAUDE, CHATGPT, GEMINI or OLLAMA) and the API key in that provider's section. Keys can also come from environment variables. The file stays on the server; players never see the key.\n\n//aiForReactions// false keeps the AI to conversations and uses written lines for bubbles, which saves requests."
+    }
+  ]
+}

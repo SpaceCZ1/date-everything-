@@ -1,0 +1,15 @@
+DATE A LIVE - AI CONVERSATIONS
+
+1. Copy everything in src/main/java/datealive/ into your project, replacing the old files.
+2. Delete DialogueScreen.java and ProcessDialoguePayload.java from your project.
+   (The copies in this zip are empty placeholders, so the project still builds if you forget.)
+3. Start the game once. It creates config/datealive-common.toml.
+4. In that file, set provider to CLAUDE, CHATGPT, GEMINI or OLLAMA, and paste your API key
+   in the section for that provider (OLLAMA needs no key). With provider = "NONE" (the default)
+   spirits use the scripted conversations.
+
+Keep the API key private. The config stays on the machine that runs the world and is never
+sent to players.
+
+Default models (the fast, cheap ones): claude-haiku-5-5, gpt-6-luna, gemini-3.5-flash-lite,
+gemma4 (Ollama, run 'ollama pull gemma4' first). Any other model name works too.

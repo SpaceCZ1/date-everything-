@@ -1,0 +1,30 @@
+{
+  "title": "DEM Threat",
+  "icon": "datealive:base_core",
+  "covers": [
+    "datealive:base_core",
+    "datealive:nibelcol_fragment",
+    "datealive:adeptus_insignia",
+    "datealive:signal_scrambler"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Spirits and Shidos draw DEM's attention: sealing, harvesting fissures, killing DEM's units and clearing wrecks raise a hidden **Threat**, shown as **five stars** at the top right. It fades when you lie low.\n\n**From two stars, DEM send strike teams**, warned 30 seconds ahead on their radio: Bandersnatch in drop pods, then a **Nibelcol** swarm, then ranked **Adepti**, and at five stars sometimes **Ellen Mathers** or **Artemisia**, who withdraw when beaten.\n\nThey go for your **Base Core**, else one of your Fissure Extractors, else you."
+    },
+    {
+      "type": "text",
+      "title": "The Base Core",
+      "text": "One per player: where you make your stand. While you're near it, raids come there. Its window shows its integrity, your Threat and the defenses around it.\n\n**Win** (every unit down) for salvage and a big drop in Threat. **A breach** takes the core offline for {cfg:dem.base.offlineMinutes} minutes, and DEM take {cfg:dem.base.stealPercent}% of the Reiryoku stored near it. With //demRaidGriefing// on, a breached core blows up."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:base_core"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:signal_scrambler",
+      "text": "Sends DEM false readings: {cfg:dem.scrambler.drop} Threat off, once every {cfg:dem.scrambler.cooldownMinutes} minutes. Made from Nibelcol Fragments."
+    }
+  ]
+}

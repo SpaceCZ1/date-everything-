@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:orbit_reached",
+  "display": {
+    "icon": {
+      "id": "datealive:uplink_array"
+    },
+    "title": {
+      "translate": "advancements.datealive.uplink_array.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.uplink_array.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

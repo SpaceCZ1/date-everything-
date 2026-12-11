@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:orbit_reached",
+  "display": {
+    "icon": {
+      "id": "datealive:custom_cr_unit_helmet"
+    },
+    "title": {
+      "translate": "advancements.datealive.custom_piece.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.custom_piece.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

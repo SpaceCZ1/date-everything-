@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:geothermal_plant",
+  "display": {
+    "icon": {
+      "id": "datealive:battery_controller"
+    },
+    "title": {
+      "translate": "advancements.datealive.battery_bank.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.battery_bank.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

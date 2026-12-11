@@ -1,0 +1,10 @@
+{
+  "title": "The Wizard Tree",
+  "icon": "minecraft:redstone_torch",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Realizer weapon damage, kills, techniques and the Territory soaking hits earn **Wizard experience**. Each level gives a point, and every fifth level one more.\n\n**Upgrades** (five ranks each): Realizer Capacity, Heat Sinks, Heat Tolerance, Territory, Firepower, Thrusters.\n\n**Techniques**, each learned once:\n\n**Emergency Vent** dumps half your heat, even locked out. **Thruster Burst** dashes. **Scanner Pulse** makes everything near glow. **Territory Bind** holds everything near. **Overdrive**: weapons that make no heat for a while, then a lot. **Territory Crush** throws everything near back, hard.\n\nEach needs the module it uses. The **HUD** at the bottom right shows your level, Territory, modules, bandwidth and heat."
+    }
+  ]
+}

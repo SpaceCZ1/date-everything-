@@ -1,0 +1,15 @@
+{
+  "title": "Sealing",
+  "icon": "minecraft:pink_dye",
+  "pages": [
+    {
+      "type": "text",
+      "text": "At **100 affection** she trusts you completely, and the dating menu offers **Seal**. Her power flows into you: you're a **Shido** now.\n\n**A Shido** casts the skills and [[angel_uses|Angel uses]] of every Spirit he has sealed, each with its own [[spirit_tree|tree]]. He pays half their Reiryoku and hits a little softer than she would.\n\nA Shido can't use a [[sephira_crystal|Sephira crystal]], a Spirit can't seal anyone, and a [[license|Wizard]] can't do either."
+    },
+    {
+      "type": "text",
+      "title": "Living with her",
+      "text": "**Sneak and right-click** her to switch Follow, Stay and Home (with a [[spirit_bed|Spirit Bed]]).\n\nShe can be **summoned** from the [[journal|Journal]], from anywhere.\n\n**Keep her happy.** A sealed Spirit left alone for three days starts losing affection. If she dies while sealed to you, or you die in front of her, she can fall into despair as a [[demon_kings|Demon King]].\n\n**The AST** hunt sealed Spirits: see [[ast|the AST]]."
+    }
+  ]
+}

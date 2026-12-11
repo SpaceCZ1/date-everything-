@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/geyser_vent"
+    },
+    "active=true": {
+      "model": "datealive:block/geyser_vent"
+    }
+  }
+}

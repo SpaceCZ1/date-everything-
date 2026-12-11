@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/military_rtg"
+    },
+    "active=true": {
+      "model": "datealive:block/military_rtg"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/heat_exchanger",
+    "top": "datealive:block/heat_exchanger_top",
+    "bottom": "datealive:block/heat_exchanger_top"
+  }
+}

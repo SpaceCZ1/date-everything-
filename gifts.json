@@ -1,0 +1,15 @@
+{
+  "title": "Gifts",
+  "icon": "minecraft:cake",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Gift** in the dating menu gives her what's in your hand. Every Spirit has a **favorite** item:\n\n**Her favorite:** +30 affection, and hearts.\n\n**Something she likes:** +10.\n\n**Something ordinary:** +2.\n\n**Something she hates:** -15.\n\nDemon Kings are harder to please: a third of the good, twice the bad.\n\nShe takes another gift after {cfg:gifts.cooldownSeconds} seconds. The [[journal|Journal]] remembers what she loved."
+    },
+    {
+      "type": "text",
+      "title": "Your favorite",
+      "text": "**Choosing your own favorite:** when you become a Spirit yourself, you pick the item others must bring you. The window has a search box: type part of a name or an id; with several words, all must match."
+    }
+  ]
+}

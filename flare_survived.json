@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:orbit_reached",
+  "display": {
+    "icon": {
+      "id": "minecraft:sunflower"
+    },
+    "title": {
+      "translate": "advancements.datealive.flare_survived.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.flare_survived.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

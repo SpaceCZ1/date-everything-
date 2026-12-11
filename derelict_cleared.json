@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:orbit_reached",
+  "display": {
+    "icon": {
+      "id": "datealive:dem_data_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.derelict_cleared.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.derelict_cleared.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

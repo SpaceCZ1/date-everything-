@@ -1,0 +1,22 @@
+{
+  "title": "Meeting a Spirit",
+  "icon": "minecraft:spyglass",
+  "covers": [
+    "datealive:crystal_radar"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A Spirit comes through when a **spacequake** strikes: the [[ritual|spacequake ritual]] calls one. Which Spirits can come is a server setting; the four dark ones (Nahemah, Satan, Beelzebub, Lucifugus) only appear when a Spirit falls into despair as a [[demon_kings|Demon King]].\n\nThe AST come with her: a squad drops to deal with her. Keep her alive.\n\nEach Spirit has a **name**, a **personality** (shy, proud, cheerful...) and an **affection** for you, from below zero to 100. Right-click her to open the **dating menu**: talk, give a gift, ask her out, and seal her once she trusts you.\n\nHitting her costs affection. So does neglect: a sealed Spirit you leave alone for three days loses some every day after, and at low affection she can turn rogue or fall into despair."
+    },
+    {
+      "type": "text",
+      "title": "Finding them",
+      "text": "The **Crystal Radar** finds Spirit crystals and [[fissures|fissures]] around you. A Wizard's [[cr_units|Reiryoku Scanner]] shows Spirits on its compass.\n\n**A Spirit who dies** may drop her [[sephira_crystal|Sephira crystal]]. A Spirit sealed to you who dies falls into despair instead."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:crystal_radar"
+    }
+  ]
+}

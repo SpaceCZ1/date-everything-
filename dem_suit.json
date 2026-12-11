@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:blueprint_research",
+  "display": {
+    "icon": {
+      "id": "datealive:dem_mk3_chestplate"
+    },
+    "title": {
+      "translate": "advancements.datealive.dem_suit.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.dem_suit.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

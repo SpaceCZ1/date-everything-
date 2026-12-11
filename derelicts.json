@@ -1,0 +1,15 @@
+{
+  "title": "Derelicts",
+  "icon": "datealive:dem_data_core",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:dem_data_core"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Some of the field's empty spaces hold **derelicts**: DEM satellites and wrecked cruisers, still guarded by Bandersnatch remnants. Beat a derelict's core as you would a [[dem_ships|wreck's]].\n\nTheir cores drop **DEM Data Cores**: every [[custom_suit|Realizer Core]] and special [[cyberware|implant]] needs one, and an [[uplink|Uplink Dish]] decrypts them into blueprints."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:fuel_canister",
+  "display": {
+    "icon": {
+      "id": "datealive:fuel_cell_controller"
+    },
+    "title": {
+      "translate": "advancements.datealive.fuel_cell.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.fuel_cell.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

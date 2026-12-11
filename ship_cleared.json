@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:bandersnatch_kill",
+  "display": {
+    "icon": {
+      "id": "datealive:ship_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.ship_cleared.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.ship_cleared.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

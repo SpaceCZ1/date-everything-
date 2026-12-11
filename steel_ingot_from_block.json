@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "datealive:steel_block"
+    }
+  ],
+  "result": {
+    "id": "datealive:steel_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:moon_landing",
+  "display": {
+    "icon": {
+      "id": "datealive:dem_hull_light"
+    },
+    "title": {
+      "translate": "advancements.datealive.lunar_ark.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.lunar_ark.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

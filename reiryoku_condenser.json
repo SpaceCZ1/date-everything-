@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SGS",
+    "CKC",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "K": {
+      "item": "datealive:reiryoku_container"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "result": {
+    "id": "datealive:reiryoku_condenser",
+    "count": 1
+  }
+}

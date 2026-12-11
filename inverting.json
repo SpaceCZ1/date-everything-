@@ -1,0 +1,20 @@
+{
+  "title": "Inverting",
+  "icon": "datealive:crystal_lucifugus",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Invert** from the quick wheel's hub while transformed; it asks first. Your crystal becomes a **Qlipha**: far stronger at once, burning away over {cfg:inverse.qlipha.minutes} minutes.\n\n**At first:** +{cfg:inverse.qlipha.damagePercent}% damage, {cfg:inverse.qlipha.guardPercent}% less taken, +{cfg:inverse.qlipha.healthPercent}% health, +{cfg:inverse.qlipha.speedPercent}% speed, skills at {cfg:inverse.qlipha.costPercent}% cost."
+    },
+    {
+      "type": "text",
+      "title": "Burning out",
+      "text": "**The end:** in the last {cfg:inverse.qlipha.failingPercent}% of the time your max health shrinks to one heart. Then you die, and **dying while inverted loses your crystal**: you come back human.\n\nNo detransforming. Sandalphon, Metatron, Rasiel and Zafkiel wear their [[demon_kings|Demon King]]'s dress."
+    },
+    {
+      "type": "text",
+      "title": "Coming back",
+      "text": "**An ally can reach you:** right-click each other (the second within {cfg:inverse.qlipha.handSeconds}s), then stay within {cfg:inverse.qlipha.reachRange} blocks for {cfg:inverse.qlipha.reachSeconds}s. Another Zafkiel's Dalet works too.\n\n**You stay a Spirit,** worn out, and can't invert again for {cfg:inverse.qlipha.againMinutes} minutes."
+    }
+  ]
+}

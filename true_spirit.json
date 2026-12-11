@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:crystal_zafkiel"
+    },
+    "title": {
+      "translate": "advancements.datealive.true_spirit.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.true_spirit.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

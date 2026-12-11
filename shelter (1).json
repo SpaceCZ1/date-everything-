@@ -1,0 +1,17 @@
+{
+  "title": "Spacequake Shelter",
+  "icon": "datealive:spacequake_shelter",
+  "covers": [
+    "datealive:spacequake_shelter"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A **Spacequake Shelter** placed on its own protects everyone within {cfg:bunkers.core.standaloneRadius} blocks while it has HP ({cfg:bunkers.core.standaloneHp}). Built into a [[bunkers|bunker]], it protects everyone inside the whole bunker.\n\nSpacequakes ({cfg:bunkers.damage.spacequake} HP), explosions, mining its walls and raids wear it down. At 0 it protects nothing until repaired.\n\n**Repairs:** iron, steel or obsidian in its slot or used on it (sneak to use as many as it needs), FE through cables, and a slow self-repair once it's left alone."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:spacequake_shelter"
+    }
+  ]
+}

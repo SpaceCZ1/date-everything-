@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:fabricator_blueprint"
+    },
+    "title": {
+      "translate": "advancements.datealive.blueprint_research.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.blueprint_research.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

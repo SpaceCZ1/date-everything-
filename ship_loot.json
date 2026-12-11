@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:ship_cleared",
+  "display": {
+    "icon": {
+      "id": "datealive:cargo_crate"
+    },
+    "title": {
+      "translate": "advancements.datealive.ship_loot.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.ship_loot.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

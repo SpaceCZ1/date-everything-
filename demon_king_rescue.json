@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:first_seal",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "advancements.datealive.demon_king_rescue.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.demon_king_rescue.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "line": "datealive:block/reiryoku_conduit",
+    "particle": "datealive:block/reiryoku_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        0
+      ],
+      "to": [
+        10,
+        10,
+        6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#line",
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#line",
+          "uv": [
+            0,
+            6,
+            6,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#line",
+          "uv": [
+            0,
+            6,
+            6,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#line",
+          "uv": [
+            6,
+            0,
+            10,
+            6
+          ]
+        },
+        "down": {
+          "texture": "#line",
+          "uv": [
+            6,
+            0,
+            10,
+            6
+          ]
+        }
+      }
+    }
+  ]
+}

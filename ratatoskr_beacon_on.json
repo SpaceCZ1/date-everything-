@@ -1,0 +1,284 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "base": "datealive:block/ratatoskr_beacon_base",
+    "mast": "datealive:block/ratatoskr_beacon_mast",
+    "lamp": "datealive:block/ratatoskr_beacon_lamp",
+    "lamp_on": "datealive:block/ratatoskr_beacon_lamp_on",
+    "particle": "datealive:block/ratatoskr_beacon_mast"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        3,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base",
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#base",
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#base",
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#base",
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#base",
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        3,
+        6
+      ],
+      "to": [
+        10,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            13
+          ]
+        },
+        "south": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            13
+          ]
+        },
+        "east": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            13
+          ]
+        },
+        "up": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#mast",
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        10,
+        4
+      ],
+      "to": [
+        12,
+        14,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lamp_on",
+          "uv": [
+            4,
+            2,
+            12,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#lamp_on",
+          "uv": [
+            4,
+            2,
+            12,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#lamp_on",
+          "uv": [
+            4,
+            2,
+            12,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#lamp_on",
+          "uv": [
+            4,
+            2,
+            12,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#lamp_on",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#base",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        14,
+        7.5
+      ],
+      "to": [
+        8.5,
+        16,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            0,
+            8.5,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.5
+          ]
+        },
+        "down": {
+          "texture": "#mast",
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.5
+          ]
+        }
+      }
+    }
+  ]
+}

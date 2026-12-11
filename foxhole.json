@@ -1,0 +1,63 @@
+{
+ "name": "Foxhole",
+ "description": "A one-room hole in the ground: a hatch, a ladder, and a core. Quick to dig in when the sky tears open.",
+ "kind": "underground",
+ "tier": 1,
+ "integrity": 800,
+ "ground": 5,
+ "anchor": [
+  2,
+  3
+ ],
+ "palette": {
+  "#": "datealive:bunker_wall",
+  "C": "datealive:spacequake_shelter",
+  "l": "minecraft:lantern[hanging=false]",
+  "|": "minecraft:ladder[facing=north]",
+  "H": "minecraft:spruce_trapdoor[facing=north,half=top,open=false]"
+ },
+ "layers": [
+  [
+   "#####",
+   "#####",
+   "#####",
+   "#####",
+   "#####"
+  ],
+  [
+   "#####",
+   "#C.l#",
+   "#...#",
+   "#.|.#",
+   "#####"
+  ],
+  [
+   "#####",
+   "#...#",
+   "#...#",
+   "#.|.#",
+   "#####"
+  ],
+  [
+   "#####",
+   "#####",
+   "#####",
+   "##|##",
+   "#####"
+  ],
+  [
+   "     ",
+   "     ",
+   "     ",
+   "  H  ",
+   "     "
+  ],
+  [
+   "     ",
+   "     ",
+   "     ",
+   "     ",
+   "     "
+  ]
+ ]
+}

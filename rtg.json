@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:ship_loot",
+  "display": {
+    "icon": {
+      "id": "datealive:military_rtg"
+    },
+    "title": {
+      "translate": "advancements.datealive.rtg.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.rtg.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.halvanhelev.hum": {
+   "loop": true,
+   "animation_length": 2.0,
+   "bones": {
+    "gem": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "2.0": [
+       0,
+       0,
+       360
+      ]
+     },
+     "scale": {
+      "0.0": [
+       1,
+       1,
+       1
+      ],
+      "1.0": [
+       1.35,
+       1.35,
+       1.35
+      ],
+      "2.0": [
+       1,
+       1,
+       1
+      ]
+     }
+    }
+   }
+  }
+ }
+}

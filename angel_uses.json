@@ -1,0 +1,18 @@
+{
+  "title": "Angel Uses",
+  "icon": "datealive:angel_construct",
+  "covers": [
+    "datealive:angel_construct"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Every Angel has **three uses outside a fight** (each Demon King's has two), on the quick wheel after your combat skills, marked ✧. Bind and cast them like any skill. Each costs Reiryoku and recharges. The first is there from level 1, the others from 5 and 10.\n\n**Building & gathering:** fell a tree, cut a tunnel, smelt, swap blocks, freeze a bridge or a lake.\n\n**Farming & time:** grow crops, age animals, run furnaces ahead.\n\n**Travel & finding:** throne steps, updrafts, ores, structures, where you died, light, scanning, the sky, home.\n\n**Helping people:** heal, rain, calm mobs, charm villagers, mend, cleanse.\n\nA Shido uses his Spirits' at half the cost and 60% the size. Blocks change only where you could build: claims, spawn protection and bunkers hold."
+    },
+    {
+      "type": "text",
+      "title": "Good to know",
+      "text": "Ice bridges, throne steps and light orbs are **Angel Constructs**: they drop nothing, break at a touch and fade.\n\nGamerules: //angelUses//, //angelBlockEdits//, //angelBuilding//, //angelFarming//, //angelTravel//, //angelHelping//. Every use has its own on/off, cost, recharge and level in the server settings."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PGP",
+    "GCG",
+    "PGP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:packed_ice"
+    },
+    "G": {
+      "item": "datealive:gold_cable"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    }
+  },
+  "result": {
+    "id": "datealive:superconducting_cable",
+    "count": 4
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SSS",
+    "PPP",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "P": {
+      "item": "datealive:fluid_pipe"
+    }
+  },
+  "result": {
+    "id": "datealive:reinforced_fluid_pipe",
+    "count": 3
+  }
+}

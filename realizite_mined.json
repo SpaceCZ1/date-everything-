@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:orbit_reached",
+  "display": {
+    "icon": {
+      "id": "datealive:raw_realizite"
+    },
+    "title": {
+      "translate": "advancements.datealive.realizite_mined.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.realizite_mined.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

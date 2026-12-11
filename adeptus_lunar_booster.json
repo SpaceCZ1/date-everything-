@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RMR",
+    "HDH",
+    "RDR"
+  ],
+  "key": {
+    "R": {
+      "item": "datealive:realizite_ingot"
+    },
+    "M": {
+      "item": "datealive:monocrystal_shard"
+    },
+    "H": {
+      "item": "datealive:heat_shield_tile"
+    },
+    "D": {
+      "item": "datealive:dense_asteroid_rock"
+    }
+  },
+  "result": {
+    "id": "datealive:adeptus_lunar_booster",
+    "count": 1
+  }
+}

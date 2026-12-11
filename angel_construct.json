@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "look=ice,over_water=false": {
+      "model": "datealive:block/angel_construct_ice"
+    },
+    "look=ice,over_water=true": {
+      "model": "datealive:block/angel_construct_ice"
+    },
+    "look=throne,over_water=false": {
+      "model": "datealive:block/angel_construct_throne"
+    },
+    "look=throne,over_water=true": {
+      "model": "datealive:block/angel_construct_throne"
+    },
+    "look=dark_throne,over_water=false": {
+      "model": "datealive:block/angel_construct_dark_throne"
+    },
+    "look=dark_throne,over_water=true": {
+      "model": "datealive:block/angel_construct_dark_throne"
+    },
+    "look=light,over_water=false": {
+      "model": "datealive:block/angel_construct_light"
+    },
+    "look=light,over_water=true": {
+      "model": "datealive:block/angel_construct_light"
+    }
+  }
+}

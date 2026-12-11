@@ -1,0 +1,15 @@
+{
+  "title": "Talking",
+  "icon": "minecraft:writable_book",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Talk** in the dating menu starts a conversation: a few questions, each with a good, an okay and a bad answer. Good answers raise her affection; a really bad one ends the talk at once and costs some. A card at the end shows how it went.\n\nAfter a talk you wait {cfg:talks.cooldownSeconds} seconds before the next with the same Spirit (0: no wait). The dating menu shows the time left.\n\n**With an AI provider** set up on the server, you type what you want and she answers in her own voice, remembering notes about you. Without one, she uses written conversations."
+    },
+    {
+      "type": "text",
+      "title": "Ask Fraxinus",
+      "text": "The **✦ Ask Fraxinus** button in the talk window asks Ratatoskr's crew for a hint ({cfg:fraxinus.hintsPerTalk} a talk). Usually it's Reine, who's right. About {cfg:fraxinus.wrongChance}% of the time Kannazuki grabs the microphone, and his advice is the bad answer.\n\n**Speech bubbles:** Spirits who follow you comment on the world: nightfall, rain, a new biome, low health. With {cfg:comments.enabled} on, at most once every {cfg:comments.cooldownSeconds} seconds."
+    }
+  ]
+}

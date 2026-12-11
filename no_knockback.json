@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "datealive:vacuum",
+    "datealive:solar_flare",
+    "datealive:qlipha_burnout"
+  ]
+}

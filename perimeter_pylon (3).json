@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/perimeter_pylon"
+    },
+    "active=true": {
+      "model": "datealive:block/perimeter_pylon_on"
+    }
+  }
+}

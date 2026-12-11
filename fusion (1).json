@@ -1,0 +1,95 @@
+{
+  "title": "Fusion Reactor",
+  "icon": "datealive:fusion_controller",
+  "covers": [
+    "datealive:fusion_controller",
+    "datealive:reactor_casing",
+    "datealive:reactor_glass",
+    "datealive:reactor_coolant_port",
+    "datealive:reactor_power_port",
+    "datealive:magnetic_coil"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "5 x 5 x 5",
+      "check": "fusion",
+      "layers": [
+        [
+          "CCCCC",
+          "CGGGC",
+          "CGGGC",
+          "CGGGC",
+          "CCCCC"
+        ],
+        [
+          "CCCCC",
+          "CMMMC",
+          "CMMMC",
+          "CMMMC",
+          "CCCCC"
+        ],
+        [
+          "CCCCC",
+          "CMMMC",
+          "WM.MP",
+          "CMMMC",
+          "CCXCC"
+        ],
+        [
+          "CCCCC",
+          "CMMMC",
+          "CMMMC",
+          "CMMMC",
+          "CCCCC"
+        ],
+        [
+          "CCCCC",
+          "CGGGC",
+          "CGGGC",
+          "CGGGC",
+          "CCCCC"
+        ]
+      ],
+      "key": {
+        "C": "datealive:reactor_casing",
+        "G": "datealive:reactor_glass",
+        "M": "datealive:magnetic_coil",
+        "X": "datealive:fusion_controller",
+        "W": "datealive:reactor_coolant_port",
+        "P": "datealive:reactor_power_port",
+        ".": "minecraft:air"
+      },
+      "text": "Casing on the edges. The faces' middles: casing, glass, ports and one controller. Inside, 26 Magnetic Coils around an empty plasma chamber."
+    },
+    {
+      "type": "text",
+      "title": "Running it",
+      "text": "1. **Charge it** through a Power Port: {cfg:power.fusion.ignitionEnergy} FE to light.\n\n2. **Water** into a Coolant Port.\n\n3. **Fuel:** a Deuterium and a Tritium Canister.\n\n4. **Ignite.** It heats the plasma for {cfg:power.fusion.heatupSeconds} seconds, then burns, making {cfg:power.fusion.output} FE a tick (less its coils' upkeep) out of its Power Ports.\n\n**Heat:** water cools it. Without enough it climbs; at {cfg:power.fusion.warnPercent}% it warns, at 100% it **melts down**. With //powerFailures// off it scrams instead."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fusion_controller"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reactor_casing"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reactor_glass"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reactor_coolant_port"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reactor_power_port"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:magnetic_coil"
+    }
+  ]
+}

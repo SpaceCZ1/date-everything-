@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:custom_piece",
+  "display": {
+    "icon": {
+      "id": "datealive:custom_cr_unit_chestplate"
+    },
+    "title": {
+      "translate": "advancements.datealive.custom_full.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.custom_full.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

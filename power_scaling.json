@@ -1,0 +1,15 @@
+{
+  "title": "Power Scaling",
+  "icon": "minecraft:diamond_chestplate",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Other mods can make a player far stronger than this mod expects. Power scaling keeps its enemies a match.\n\n**Power** compares a player with one in full diamond holding a diamond sword (power 1): her attack damage, and her health with her armor. Other mods count through those, through the attributes listed in [[other_mods|extraAttributes]], and through their own bridges ([[tensura|Tensura]]'s EP)."
+    },
+    {
+      "type": "text",
+      "title": "How it scales",
+      "text": "**Mode** ({cfg:compat.mode}): //Off// never scales. //Auto// scales only against players past {cfg:compat.threshold}% power, so playing without such mods changes nothing. //Always// scales both ways, from {cfg:compat.minPercent}% to {cfg:compat.maxPercent}%.\n\n**Health:** an enemy gets it when it appears, from the strongest player within {cfg:compat.range} blocks, and keeps it. **Damage:** from the player it hits.\n\n**/datealive compat** shows each player's power and what enemies get against her."
+    }
+  ]
+}

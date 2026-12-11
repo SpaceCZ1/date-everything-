@@ -1,0 +1,59 @@
+{
+  "title": "Fuel Cells",
+  "icon": "datealive:fuel_cell",
+  "covers": [
+    "datealive:electrolyzer",
+    "datealive:chemical_processor",
+    "datealive:fuel_cell",
+    "datealive:fuel_cell_controller",
+    "datealive:pressure_regulator",
+    "datealive:lithium_crystal",
+    "datealive:lithium_deposit",
+    "datealive:empty_canister",
+    "datealive:hydrogen_canister",
+    "datealive:hydrazine_canister",
+    "datealive:deuterium_canister",
+    "datealive:tritium_canister"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A **High-Voltage Electrolyzer** fills **Empty Fuel Canisters** with **hydrogen** from water and power (or **deuterium**, for fusion). A **Chemical Processor** turns hydrogen into **hydrazine**, a denser fuel (or lithium into **tritium**).\n\n**A fuel cell stack:** a **Fuel Cell Controller** with **Fuel Cells** and **Pressure Regulators** joined to it face to face. Put canisters in the controller and press Start.\n\n**Pressure:** each regulator keeps a few cells safe (fewer on hydrazine). With too few, pressure climbs, and at 100% the stack **ruptures**. Gamerule //powerFailures// off: it shuts down safely instead.\n\nSpent canisters come back empty."
+    },
+    {
+      "type": "items",
+      "title": "Canisters",
+      "items": [
+        "datealive:empty_canister",
+        "datealive:hydrogen_canister",
+        "datealive:hydrazine_canister",
+        "datealive:deuterium_canister",
+        "datealive:tritium_canister"
+      ]
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:electrolyzer"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:chemical_processor"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fuel_cell_controller"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fuel_cell"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:pressure_regulator"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:empty_canister"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "glow=0": {
+      "model": "datealive:block/spacequake_fissure_0"
+    },
+    "glow=1": {
+      "model": "datealive:block/spacequake_fissure_1"
+    },
+    "glow=2": {
+      "model": "datealive:block/spacequake_fissure_2"
+    },
+    "glow=3": {
+      "model": "datealive:block/spacequake_fissure_3"
+    }
+  }
+}

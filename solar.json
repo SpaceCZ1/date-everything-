@@ -1,0 +1,72 @@
+{
+  "title": "Solar and Geothermal",
+  "icon": "datealive:solar_panel",
+  "covers": [
+    "datealive:solar_panel",
+    "datealive:advanced_solar_panel",
+    "datealive:geo_probe",
+    "datealive:geyser_vent",
+    "datealive:geothermal_turbine",
+    "datealive:geothermal_casing",
+    "datealive:heat_exchanger"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Solar Panels** make up to {cfg:power.solar.basicPeak} FE a tick at noon (Advanced: {cfg:power.solar.advancedPeak}), less morning and evening, none at night or under a roof, {cfg:power.solar.rainPercent}% in rain."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:solar_panel"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:advanced_solar_panel"
+    },
+    {
+      "type": "text",
+      "title": "Geysers",
+      "text": "**Geysers** are clusters of two to five **Geyser Vents** deep underground. A **Geo Probe** hears the nearest: which way, how far, how deep and how hot. You can hear them hiss in caves. A wild vent erupts with scalding steam now and then.\n\n**Lithium Deposits** line their walls: lithium for [[fuel_cells|tritium]]."
+    },
+    {
+      "type": "multiblock",
+      "title": "A geothermal plant",
+      "check": "geothermal",
+      "layers": [
+        [
+          "CCC",
+          "CVC",
+          "CCC"
+        ],
+        [
+          "EEE",
+          "ETE",
+          "EEE"
+        ]
+      ],
+      "key": {
+        "C": "datealive:geothermal_casing",
+        "V": "datealive:geyser_vent",
+        "T": "datealive:geothermal_turbine",
+        "E": "datealive:heat_exchanger"
+      },
+      "text": "The turbine on the vent, eight casings around the vent, and up to eight Heat Exchangers on the casings. It makes {cfg:power.geothermal.baseOutput} FE a tick on a hot vent, {cfg:power.geothermal.exchangerPercent}% more for each exchanger, day and night."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:geo_probe"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:geothermal_turbine"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:geothermal_casing"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:heat_exchanger"
+    }
+  ]
+}

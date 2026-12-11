@@ -1,0 +1,19 @@
+{
+  "title": "Spirit Bed",
+  "icon": "datealive:spirit_bed",
+  "covers": [
+    "datealive:spirit_bed"
+  ],
+  "pages": [
+    {
+      "type": "recipe",
+      "id": "datealive:spirit_bed",
+      "text": "Place it, right-click it, and pick which of your sealed Spirits lives there."
+    },
+    {
+      "type": "text",
+      "title": "Her jobs",
+      "text": "**Her area:** 4 to 32 blocks around the bed. She sleeps there at night.\n\n**Her jobs:** every Spirit has three of farming, guarding, animal care, cooking, fishing, mining, woodcutting and gathering. She does each one her area allows, a couple of minutes at a time. The bed window says which are possible and why not.\n\n**Put a chest next to the bed** (or a barrel): everything she makes goes in there. A full chest pauses her.\n\nFarming needs planted crops, animal care two farm animals, cooking a furnace, smoker or campfire, fishing open water, mining open stone, woodcutting logs, gathering flowers or grass. Fishing, mining, woodcutting and gathering put something in the chest every {cfg:home.workSeconds} seconds."
+    }
+  ]
+}

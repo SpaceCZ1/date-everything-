@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/quantum_battery_cell",
+    "top": "datealive:block/battery_cell_top",
+    "bottom": "datealive:block/battery_cell_top"
+  }
+}

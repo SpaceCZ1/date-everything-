@@ -1,0 +1,56 @@
+{
+  "title": "Steel Blast Furnace",
+  "icon": "datealive:steel_blast_furnace",
+  "covers": [
+    "datealive:steel_blast_furnace",
+    "datealive:steel_ingot",
+    "datealive:steel_block"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "The furnace",
+      "check": "steel_furnace",
+      "layers": [
+        [
+          "BBB",
+          "BBB",
+          "BBB"
+        ],
+        [
+          "BBB",
+          "B.B",
+          "BCB"
+        ],
+        [
+          "BBB",
+          "B.B",
+          "BBB"
+        ]
+      ],
+      "key": {
+        "B": "minecraft:bricks",
+        "C": "datealive:steel_blast_furnace",
+        ".": "minecraft:air"
+      },
+      "text": "Place the controller facing you, then a 3x3x3 cube of bricks behind it. The inside and the chimney hole stay empty."
+    },
+    {
+      "type": "text",
+      "title": "Making steel",
+      "text": "Right-click the controller. If something's wrong, angry faces mark missing bricks and smoke marks what's in the way.\n\n**One iron ingot and one coal (or charcoal) make one steel ingot.** Fuel goes in the fuel slot: one coal lasts five ingots. Hoppers can fill it and pull the steel out.\n\nSteel is only made here."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:steel_blast_furnace"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:steel_block"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:steel_ingot_from_block"
+    }
+  ]
+}

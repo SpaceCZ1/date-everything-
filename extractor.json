@@ -1,0 +1,52 @@
+{
+  "title": "Fissure Extractor",
+  "icon": "datealive:fissure_extractor",
+  "covers": [
+    "datealive:fissure_extractor",
+    "datealive:extractor_casing",
+    "datealive:reiryoku_container"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "On a fissure",
+      "check": "extractor",
+      "layers": [
+        [
+          "CCC",
+          "CXC",
+          "CCC"
+        ],
+        [
+          "...",
+          ".E.",
+          "..."
+        ]
+      ],
+      "key": {
+        "C": "datealive:extractor_casing",
+        "X": "datealive:spacequake_fissure",
+        "E": "datealive:fissure_extractor",
+        ".": "minecraft:air"
+      },
+      "text": "Dig out the eight blocks around the fissure, put an Extractor Casing in each, and the Extractor on top of the fissure."
+    },
+    {
+      "type": "text",
+      "title": "Filling containers",
+      "text": "Run power into the Extractor or any casing ({cfg:extractor.energyPerTick} FE a tick while it draws). Put empty **Reiryoku Containers** in on the left; it draws {cfg:extractor.perSecond} Reiryoku a second, and full ones come out on the right. Hoppers and pipes can feed it.\n\nA container holds {cfg:reiryoku.containerCapacity} Reiryoku. Placed, it glows by how full it is; broken, it keeps its Reiryoku.\n\nFull containers feed the [[ritual|ritual]], the Fabricator's better [[cr_units|CR-Units]], [[base_defense|turrets]] and the [[orbit|Reiryoku Condenser]]."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fissure_extractor"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:extractor_casing"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reiryoku_container"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/capacitor_bank",
+    "top": "datealive:block/workshop_module_top",
+    "bottom": "datealive:block/workshop_module_top"
+  }
+}

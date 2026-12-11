@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:rtg",
+  "display": {
+    "icon": {
+      "id": "datealive:perimeter_pylon"
+    },
+    "title": {
+      "translate": "advancements.datealive.perimeter.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.perimeter.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

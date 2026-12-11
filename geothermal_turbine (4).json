@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "datealive:block/geothermal_turbine_front",
+    "side": "datealive:block/machine_side",
+    "top": "datealive:block/heat_exchanger_top"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "datealive:block/uplink_dish"
+    },
+    "active=false,facing=east": {
+      "model": "datealive:block/uplink_dish",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "datealive:block/uplink_dish",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "datealive:block/uplink_dish",
+      "y": 270
+    },
+    "active=true,facing=north": {
+      "model": "datealive:block/uplink_dish_on"
+    },
+    "active=true,facing=east": {
+      "model": "datealive:block/uplink_dish_on",
+      "y": 90
+    },
+    "active=true,facing=south": {
+      "model": "datealive:block/uplink_dish_on",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "datealive:block/uplink_dish_on",
+      "y": 270
+    }
+  }
+}

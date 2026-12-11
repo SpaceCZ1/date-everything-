@@ -1,0 +1,75 @@
+{
+  "title": "CR-Units and Bandwidth",
+  "icon": "datealive:cr_unit_chestplate",
+  "covers": [
+    "datealive:cr_unit_helmet",
+    "datealive:cr_unit_chestplate",
+    "datealive:cr_unit_leggings",
+    "datealive:cr_unit_boots",
+    "datealive:cr_unit_mk2_helmet",
+    "datealive:cr_unit_mk2_chestplate",
+    "datealive:cr_unit_mk2_leggings",
+    "datealive:cr_unit_mk2_boots",
+    "datealive:cr_unit_mk3_helmet",
+    "datealive:cr_unit_mk3_chestplate",
+    "datealive:cr_unit_mk3_leggings",
+    "datealive:cr_unit_mk3_boots",
+    "datealive:dem_mk2_helmet",
+    "datealive:dem_mk2_chestplate",
+    "datealive:dem_mk2_leggings",
+    "datealive:dem_mk2_boots",
+    "datealive:dem_mk3_helmet",
+    "datealive:dem_mk3_chestplate",
+    "datealive:dem_mk3_leggings",
+    "datealive:dem_mk3_boots",
+    "datealive:module_flight_1",
+    "datealive:module_flight_2",
+    "datealive:module_flight_3",
+    "datealive:module_territory_1",
+    "datealive:module_territory_2",
+    "datealive:module_territory_3",
+    "datealive:module_overclock_1",
+    "datealive:module_overclock_2",
+    "datealive:module_overclock_3",
+    "datealive:module_scanner_1",
+    "datealive:module_scanner_2",
+    "datealive:module_scanner_3",
+    "datealive:bandwidth_coil"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A **CR-Unit** is four pieces of armor. The **Wiring Suit** (the chest piece) carries your **modules**:\n\n**Flight Thrusters** fly. **Territory Shielding** takes damage for you until it's down. **Weapon Overclock** hits harder and faster, but hotter. **Reiryoku Scanner** puts a compass strip at the top of the screen: Spirits, then players and the AST, then every hostile mob, and [[fissures|fissures]] in violet.\n\nEach comes in tiers I, II and III, and each costs **bandwidth**."
+    },
+    {
+      "type": "text",
+      "title": "Bandwidth",
+      "text": "You run the **smaller** of two numbers: what your CR-Unit can run (the Wiring Suit, each other piece you wear, and up to two **Bandwidth Coils**), and what you can handle (your Wizard level).\n\nAll four modules at tier III cost more than any CR-Unit runs, so you **build for a role**: a glass cannon, a tank, a scout.\n\n**Mk I**, **Mk II Assault** and **Mk III Elite** are the AST's line. **DEM's Mk II Vanargand** and **Mk III Pendragon** run more bandwidth and hit harder, but shed heat more slowly. Above them all, the [[custom_suit|custom CR-Unit]] you design yourself."
+    },
+    {
+      "type": "items",
+      "title": "The modules (1/2)",
+      "items": [
+        "datealive:module_flight_1",
+        "datealive:module_flight_2",
+        "datealive:module_flight_3",
+        "datealive:module_territory_1",
+        "datealive:module_territory_2",
+        "datealive:module_territory_3",
+        "datealive:module_overclock_1",
+        "datealive:module_overclock_2"
+      ]
+    },
+    {
+      "type": "items",
+      "title": "The modules (2/2)",
+      "items": [
+        "datealive:module_overclock_3",
+        "datealive:module_scanner_1",
+        "datealive:module_scanner_2",
+        "datealive:module_scanner_3",
+        "datealive:bandwidth_coil"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:angel_at_work",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "translate": "advancements.datealive.odd_jobs.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.odd_jobs.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

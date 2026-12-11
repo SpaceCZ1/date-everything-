@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:true_spirit",
+  "display": {
+    "icon": {
+      "id": "datealive:purification_seal"
+    },
+    "title": {
+      "translate": "advancements.datealive.release.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.release.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

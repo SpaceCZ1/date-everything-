@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:hydrogen_canister"
+    },
+    "title": {
+      "translate": "advancements.datealive.fuel_canister.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.fuel_canister.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW",
+    "WCW",
+    "WDW"
+  ],
+  "key": {
+    "W": {
+      "item": "datealive:bunker_wall"
+    },
+    "C": {
+      "item": "datealive:spacequake_shelter"
+    },
+    "D": {
+      "item": "minecraft:iron_door"
+    }
+  },
+  "result": {
+    "id": "datealive:small_bunker_kit",
+    "count": 1
+  }
+}

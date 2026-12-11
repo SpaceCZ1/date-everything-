@@ -1,0 +1,64 @@
+{
+  "title": "Sephira Resonance",
+  "icon": "datealive:resonance_core_block",
+  "covers": [
+    "datealive:resonance_core_block"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A Spirit can take a **second** Spirit's power: a **Resonance partner**. Build the altar, then use a different Spirit's crystal on the core.\n\nA **Trial** starts: the AST drop on you, two every 15 seconds, for three minutes. Stay within 20 blocks of the altar and live. Leave or die and the crystal shatters.\n\nOnly a true Spirit can do it: not a Shido, not a Demon King, and not with a crystal of a power you have.\n\nThe partner has her own [[spirit_tree|tree]], and counts half for your stats."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:resonance_core_block"
+    },
+    {
+      "type": "multiblock",
+      "title": "The altar",
+      "check": "resonance",
+      "layers": [
+        [
+          "....S....",
+          ".........",
+          ".........",
+          ".........",
+          "S...R...S",
+          ".........",
+          ".........",
+          ".........",
+          "....S...."
+        ],
+        [
+          "....S....",
+          ".........",
+          ".........",
+          ".........",
+          "S.......S",
+          ".........",
+          ".........",
+          ".........",
+          "....S...."
+        ],
+        [
+          "....O....",
+          ".........",
+          ".........",
+          ".........",
+          "O.......O",
+          ".........",
+          ".........",
+          ".........",
+          "....O...."
+        ]
+      ],
+      "key": {
+        "R": "datealive:resonance_core_block",
+        "S": "datealive:spirit_ore",
+        "O": "minecraft:crying_obsidian",
+        ".": "minecraft:air"
+      },
+      "text": "Four pillars, four blocks out from the core: two Spirit Ore with crying obsidian on top. Diagonal pillars three blocks out work too."
+    }
+  ]
+}

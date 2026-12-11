@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:fissure_extractor"
+    },
+    "title": {
+      "translate": "advancements.datealive.fissure_extractor.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.fissure_extractor.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

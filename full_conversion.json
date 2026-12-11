@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:implant_installed",
+  "display": {
+    "icon": {
+      "id": "datealive:spinal_interface"
+    },
+    "title": {
+      "translate": "advancements.datealive.full_conversion.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.full_conversion.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

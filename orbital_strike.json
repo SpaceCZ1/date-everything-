@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:uplink_scan",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_crystal"
+    },
+    "title": {
+      "translate": "advancements.datealive.orbital_strike.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.orbital_strike.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Gamerules",
+  "icon": "minecraft:structure_block",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Per world, with **/gamerule**. The ones that switch something off:\n\n**Spirits:** //spiritProgression//, //spiritXpMultiplier//, //spiritOverdraw//, //astralDressDamage//, //instabilityShockwaves//, //instabilityCraters//, //maxServerSpirits//.\n\n**Angel uses:** //angelUses//, //angelBlockEdits//, //angelBuilding//, //angelFarming//, //angelTravel//, //angelHelping//.\n\n**Research:** //formulaResearch//, //formulaLoot//, //researchMinigame//, //researchDifficulty//."
+    },
+    {
+      "type": "text",
+      "title": "Wizards and DEM",
+      "text": "**Wizards:** //wizardProgression//, //wizardXpMultiplier//, //realizerHeat//, //wizardFlight//, //realizerLicenses//, //fabricatorBlueprints//.\n\n**Implants:** //neuralImplants//, //neuralStrain//, //strainDebuffs//, //strainBlackouts//, //implantDrawbacks//, //implantPowers//.\n\n**Wrecks and prototypes:** //demShips//, //shipGuards//, //directBlueprints//, //restoreMinigame//, //prototypeResearch//, //blueprintQuality//."
+    },
+    {
+      "type": "text",
+      "title": "The world",
+      "text": "**Spacequakes:** //spacequakeRituals//, //fissureRecharge//, //spacequakeCraters//.\n\n**Bunkers:** //bunkerKits//, //bunkerDamage//, //bunkerWalls//, //bunkerSieges//, //bunkerSelfRepair//.\n\n**DEM:** //demThreat//, //demRaids//, //demThreatVisible//, //demNamedAdepti//, //demRaidGriefing//, //westcottFight//.\n\n**Power:** //powerFailures//, //geysers//, //geyserEruptions//, //perimeterPylons//, //orbitalRelays//."
+    },
+    {
+      "type": "text",
+      "title": "Space",
+      "text": "**Orbit:** //orbitTravel//, //shuttleFuel//, //shuttleDamage//, //orbitVacuum//, //orbitLowGravity//, //solarFlares//, //foundryAnywhere//, //corePowers//, //orbitalStrikes//, //orbitalStrikeCraters//.\n\n**The Moon:** //moonTravel//, //moonLowGravity//, //moonVacuum//."
+    }
+  ]
+}

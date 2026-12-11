@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:stone_bricks"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "datealive:bunker_wall",
+    "count": 8
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:blank_formula",
+  "display": {
+    "icon": {
+      "id": "datealive:spirit_formula"
+    },
+    "title": {
+      "translate": "advancements.datealive.formula_research.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.formula_research.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "title": "Ratatoskr Manual",
+  "subtitle": "Field guide to the Spirits",
+  "chapters": [
+    {
+      "id": "start",
+      "title": "Getting Started",
+      "icon": "datealive:ratatoskr_manual",
+      "intro": "Ratatoskr's field manual: how to meet the Spirits, how to keep the world in one piece while you do, and everything you can build along the way. Pick a chapter, or type in the search box.",
+      "entries": [
+        "manual",
+        "keys",
+        "you",
+        "paths"
+      ]
+    },
+    {
+      "id": "spirits",
+      "title": "Spirits & Dating",
+      "icon": "datealive:crystal_zadkiel",
+      "intro": "Spirits arrive with spacequakes, frightened and dangerous, and the world wants them gone. Ratatoskr's answer is to make them happy: talk, gifts, dates, and finally a seal.",
+      "entries": [
+        "meeting",
+        "talking",
+        "gifts",
+        "dates",
+        "stories",
+        "sealing",
+        "journal",
+        "spirit_bed",
+        "demon_kings"
+      ]
+    },
+    {
+      "id": "powers",
+      "title": "Spirit Powers",
+      "icon": "datealive:crystal_sandalphon",
+      "intro": "A Spirit's power: her Angel, her astral dress, and the Reiryoku that runs them. Whether it's yours by a crystal or by a seal, it grows the more you use it.",
+      "entries": [
+        "sephira_crystal",
+        "transforming",
+        "reiryoku",
+        "inverting",
+        "spirit_tree",
+        "astral_dress",
+        "weapons",
+        "angels",
+        "angel_uses",
+        "resonance",
+        "purification"
+      ]
+    },
+    {
+      "id": "wizards",
+      "title": "Wizards & CR-Units",
+      "icon": "datealive:realizer_license",
+      "intro": "Not everyone needs a Spirit's power. A Wizard fights the way the AST do: a CR-Unit, Realizer modules and techniques, and the steady nerve to keep it all from overheating.",
+      "entries": [
+        "license",
+        "cr_units",
+        "loadout",
+        "wizard_tree",
+        "realizer_weapons",
+        "fabricator",
+        "blueprints",
+        "restorer",
+        "workshop",
+        "implants",
+        "custom_suit",
+        "cyberware"
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "AST & DEM",
+      "icon": "datealive:ast_radar_block",
+      "intro": "Two organisations want the Spirits gone or caught. The **AST** hunt Spirits to protect people. **DEM Industries** hunts them for profit, and comes for anyone who gets in the way.",
+      "entries": [
+        "ast",
+        "dem_ships",
+        "dem_threat",
+        "base_defense",
+        "westcott"
+      ]
+    },
+    {
+      "id": "quakes",
+      "title": "Quakes & Bunkers",
+      "icon": "datealive:spacequake_shelter",
+      "intro": "A spacequake tears a hole in the world and leaves a crater. They're how Spirits arrive, and they're called on purpose: with Reiryoku from a fissure and a Spirit Formula.",
+      "entries": [
+        "fissures",
+        "extractor",
+        "ritual",
+        "spacequakes",
+        "shelter",
+        "bunkers"
+      ]
+    },
+    {
+      "id": "machines",
+      "title": "Machines & Power",
+      "icon": "datealive:steel_blast_furnace",
+      "intro": "Steel first, then power, then everything that runs on it. The mod's machines use Forge Energy (FE), so power from other mods works too.",
+      "entries": [
+        "spirit_ore",
+        "steel",
+        "coal_generator",
+        "formula_lab",
+        "power_basics",
+        "fluids",
+        "solar",
+        "fuel_cells",
+        "rtg",
+        "fusion"
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "icon": "datealive:launch_control",
+      "intro": "Above the sky there's an asteroid field, and above that, the Moon. DEM got there first. Ratatoskr intends to catch up.",
+      "entries": [
+        "orbit",
+        "asteroids",
+        "orbit_life",
+        "derelicts",
+        "uplink",
+        "moon",
+        "lunar_ark"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings & Commands",
+      "icon": "minecraft:command_block",
+      "intro": "Almost everything in this mod can be changed: per world with gamerules, per server with the settings files. Gold numbers in this manual always show the server's settings as they are now.",
+      "entries": [
+        "settings_files",
+        "gamerules",
+        "commands",
+        "ai"
+      ]
+    },
+    {
+      "id": "compat",
+      "title": "Difficulty & Mods",
+      "icon": "minecraft:comparator",
+      "intro": "How hard the game is, and how it gets along with other mods. A difficulty preset sits on top of every other setting; power scaling keeps the AST, DEM and wild Spirits a match for players made stronger by other mods.",
+      "entries": [
+        "difficulty_presets",
+        "power_scaling",
+        "tensura",
+        "other_mods",
+        "settings_screen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/ship_core_side",
+    "top": "datealive:block/ship_core_top",
+    "bottom": "datealive:block/dem_hull_dark"
+  }
+}

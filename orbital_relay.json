@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "WWW",
+    "SES",
+    "SCS"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:white_concrete"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    }
+  },
+  "result": {
+    "id": "datealive:orbital_relay",
+    "count": 1
+  }
+}

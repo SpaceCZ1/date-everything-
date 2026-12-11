@@ -1,0 +1,24 @@
+{
+  "title": "The Earth–Orbit Uplink",
+  "icon": "datealive:uplink_dish",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:uplink_array",
+    "datealive:uplink_dish"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "An **Uplink Array** in orbit is the link: no power, loaded or not. An **Uplink Dish** on Earth, under open sky, works while its owner has an array up there.\n\n**Decrypt:** a DEM Data Core becomes a Fabricator Blueprint in {cfg:uplink.decryptSeconds} seconds.\n\n**Scan:** a map {cfg:uplink.scanRadius} blocks each way with Spirits, DEM, wrecks, players and hostiles marked. {cfg:uplink.scanFe} FE.\n\n**Orbital strike:** click the map, Fire, Confirm. After a warning beam it hits within {cfg:uplink.strikeRadius} blocks. It spares your pets and protected players, and breaks no blocks unless //orbitalStrikeCraters// is on. {cfg:uplink.strikeFe} FE, every {cfg:uplink.strikeCooldown} seconds."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:uplink_array"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:uplink_dish"
+    }
+  ]
+}

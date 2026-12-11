@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/electric_pump_side",
+    "top": "datealive:block/electric_pump_top",
+    "bottom": "datealive:block/machine_bottom"
+  }
+}

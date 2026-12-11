@@ -1,0 +1,15 @@
+{
+  "title": "Dates",
+  "icon": "minecraft:poppy",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Ask on a Date** once she likes you a little (affection above 10). She names a kind of place: a beach, a flower field, a mountain top, a village, under the stars, a walk in the rain...\n\nGet there together within {cfg:dates.timeLimitMinutes} minutes (within 12 blocks of each other). Hearts and a chime say you made it. **Talk to her there:** that talk skips the wait and earns +{cfg:dates.bonus}. Never getting there costs {cfg:dates.missPenalty}.\n\nYou can ask the same Spirit out again after {cfg:dates.cooldownMinutes} minutes."
+    },
+    {
+      "type": "text",
+      "title": "Date events",
+      "text": "On {cfg:dates.eventChance}% of dates something happens a few seconds after you arrive:\n\n**A wish:** something sweet, a flower, something warm, something shiny. Right-click her holding it.\n\n**Monsters:** beat them all.\n\n**Stay a while:** keep within 6 blocks of her for 45 seconds.\n\n**Her lost ribbon:** it glows through walls nearby. Find it and give it back.\n\nHandled well: +{cfg:dates.eventBonus} and a memory she keeps. Failed: -{cfg:dates.eventPenalty}."
+    }
+  ]
+}

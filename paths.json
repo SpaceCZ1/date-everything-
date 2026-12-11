@@ -1,0 +1,16 @@
+{
+  "title": "Three Ways to Play",
+  "icon": "minecraft:nether_star",
+  "pages": [
+    {
+      "type": "text",
+      "title": "Pick a road",
+      "text": "Everyone starts human. From there, pick a road. The roads don't mix: each one closes the other two.\n\n**The Shido:** meet a Spirit, [[talking|talk]], give [[gifts|gifts]], take her on [[dates|dates]], and when she trusts you completely, [[sealing|seal]] her power. Her power becomes yours (at a cost), and you can seal more.\n\n**The Spirit:** use a [[sephira_crystal|Sephira crystal]] and become a Spirit yourself, with her Angel, her [[astral_dress|astral dress]] and her whole [[spirit_tree|tree]] to grow into. A [[resonance|Resonance ritual]] adds a second.\n\n**The Wizard:** take a [[license|Realizer License]] and fight like the AST: a [[cr_units|CR-Unit]], modules, techniques, [[implants|implants]], and eventually a [[custom_suit|suit of your own design]] built in orbit."
+    },
+    {
+      "type": "text",
+      "title": "First steps",
+      "text": "Whatever you pick, the first steps are the same:\n\n1. Mine iron and coal, and build a [[steel|Steel Blast Furnace]]. Almost everything takes steel.\n\n2. Make power with a [[coal_generator|Coal Generator]].\n\n3. Find a **Blank Formula** in a chest and research a **Spirit Formula** in a [[formula_lab|Formula Lab]].\n\n4. Tap a [[fissures|fissure]] for Reiryoku, and use the formula in a [[ritual|ritual]]: a spacequake brings a Spirit.\n\n5. Keep a [[shelter|Spacequake Shelter]] near, and watch out for the [[ast|AST]].\n\nThe **Date A Live** advancements tab walks the same road."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:realizer_license",
+  "display": {
+    "icon": {
+      "id": "datealive:cortex_overclock"
+    },
+    "title": {
+      "translate": "advancements.datealive.implant_installed.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.implant_installed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

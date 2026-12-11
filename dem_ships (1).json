@@ -1,0 +1,25 @@
+{
+  "title": "DEM Wrecks",
+  "icon": "datealive:ship_core",
+  "covers": [
+    "datealive:ship_core",
+    "datealive:cargo_crate",
+    "datealive:dem_hull",
+    "datealive:dem_hull_dark",
+    "datealive:dem_hull_light",
+    "datealive:dem_deck",
+    "datealive:bandersnatch_core",
+    "datealive:bandersnatch_plating"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Crashed DEM ships lie nose-down in scorched ground around the overworld, about one chunk in {cfg:ships.rarity} (new chunks only).\n\n**The Ship Core** in the hold wakes when you come within {cfg:ships.guardRange} blocks and launches {cfg:ships.waves} waves of **Bandersnatch**, {cfg:ships.guardsPerWave} at a time. While its guard is up, nothing on the wreck can be opened or broken.\n\n**The cargo crates** open once the guard is down: damaged blueprints for the [[restorer|Restorer]], DEM logbooks for the [[workshop|Workshop]], Bandersnatch parts and supplies. Broken afterwards, the core drops a Bandersnatch Core and plating.\n\nThe hull blocks can be mined and built with."
+    },
+    {
+      "type": "text",
+      "title": "The Bandersnatch",
+      "text": "DEM's unmanned Wizard units: they hover at range firing laser bolts, dart in with a blade, and their **Territory** soaks up the first hits (a shell shows while it's up). They drop **Bandersnatch Plating**, and sometimes a **Core** when a player kills them."
+    }
+  ]
+}

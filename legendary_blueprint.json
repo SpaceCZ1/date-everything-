@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:blueprint_restored",
+  "display": {
+    "icon": {
+      "id": "datealive:fabricator_blueprint"
+    },
+    "title": {
+      "translate": "advancements.datealive.legendary_blueprint.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.legendary_blueprint.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

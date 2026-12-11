@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:fuel_cell",
+  "display": {
+    "icon": {
+      "id": "datealive:fusion_controller"
+    },
+    "title": {
+      "translate": "advancements.datealive.fusion.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.fusion.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

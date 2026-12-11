@@ -1,0 +1,6 @@
+{
+  "parent": "datealive:item/greatsword",
+  "textures": {
+    "inlay": "datealive:item/greatsword_inlay_charge_3"
+  }
+}

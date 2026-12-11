@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CDC",
+    "SNS",
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "S": {
+      "item": "datealive:steel_block"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "id": "datealive:fusion_controller",
+    "count": 1
+  }
+}

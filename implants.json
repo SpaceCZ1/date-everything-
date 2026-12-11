@@ -1,0 +1,56 @@
+{
+  "title": "Neural Augmentation",
+  "icon": "datealive:neural_surgery_station",
+  "covers": [
+    "datealive:neural_surgery_station",
+    "datealive:cortex_overclock",
+    "datealive:synaptic_dampener",
+    "datealive:direct_link_optics",
+    "datealive:adrenal_stabilizer",
+    "datealive:reinforced_lungs",
+    "datealive:spinal_interface",
+    "datealive:neural_shunt",
+    "datealive:myomer_fibers",
+    "datealive:realizer_grip",
+    "datealive:kinetic_legs",
+    "datealive:subdermal_weave"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**DEM bio-implants** for a Wizard: eight body slots (brain, eyes, heart, lungs, spine, arms, legs, skin), one implant each. Craft them from DEM parts and install them at a **Neural Surgery Station**: put each in its slot in the body diagram; click one of yours to mark it to come out. Surgery takes {cfg:implants.station.surgerySeconds} seconds and some power.\n\nEach implant does something good, has a **drawback**, and a **load**. Past your **tolerance** ({cfg:implants.tolerance.base}, more with Wizard levels), Neural Strain builds faster."
+    },
+    {
+      "type": "text",
+      "title": "Neural Strain",
+      "text": "The CR-Unit's heat and your techniques build **Neural Strain**; rest drains it and sleep clears it.\n\nAt {cfg:implants.strain.headachePercent}%: migraines. At {cfg:implants.strain.blurPercent}%: blurred vision. At {cfg:implants.strain.heavyPercent}%: weakness. At 100%: a **blackout**.\n\nGamerules: //neuralImplants//, //neuralStrain//, //strainDebuffs//, //strainBlackouts//, //implantDrawbacks//. Operators have **/implants**."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:neural_surgery_station"
+    },
+    {
+      "type": "items",
+      "title": "The implants (1/2)",
+      "items": [
+        "datealive:cortex_overclock",
+        "datealive:synaptic_dampener",
+        "datealive:direct_link_optics",
+        "datealive:adrenal_stabilizer",
+        "datealive:reinforced_lungs",
+        "datealive:spinal_interface",
+        "datealive:neural_shunt",
+        "datealive:myomer_fibers"
+      ]
+    },
+    {
+      "type": "items",
+      "title": "The implants (2/2)",
+      "items": [
+        "datealive:realizer_grip",
+        "datealive:kinetic_legs",
+        "datealive:subdermal_weave"
+      ]
+    }
+  ]
+}

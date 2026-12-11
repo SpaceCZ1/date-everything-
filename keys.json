@@ -1,0 +1,10 @@
+{
+  "title": "Keys and the Quick Wheel",
+  "icon": "minecraft:compass",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Four keys do almost everything:\n\n**{key:datealive.ability_menu}** opens the **quick wheel**. Its hub has Transform, the [[journal|Spirit Journal]], the [[spirit_tree|Spirit Tree]] and the [[astral_dress|Astral Dress]] picker (for a Wizard: [[loadout|Loadout]] and the [[wizard_tree|Wizard Tree]]). Your skills go around it. Left-click a skill to bind it to the first cast key, right-click for the second.\n\n**{key:datealive.execute}** and **{key:datealive.execute2}** cast the two bound skills.\n\n**{key:datealive.dodge}** dodges.\n\nTransform ({key:datealive.transform}), the Journal ({key:datealive.journal}), the dress picker ({key:datealive.astral_dress}) and the Spirit Tree ({key:datealive.spirit_tree}) have their own keys too, unbound to start with: set them in Controls if you'd like them."
+    }
+  ]
+}

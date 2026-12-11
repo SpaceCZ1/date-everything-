@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "datealive:block/quantum_battery_cell"
+    }
+  }
+}

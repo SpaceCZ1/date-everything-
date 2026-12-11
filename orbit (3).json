@@ -1,0 +1,70 @@
+{
+  "title": "Getting to Orbit",
+  "icon": "datealive:launch_control",
+  "covers": [
+    "datealive:launch_pad",
+    "datealive:launch_control",
+    "datealive:shuttle_hull_plating",
+    "datealive:heat_shield_tile",
+    "datealive:shuttle_energy_core",
+    "datealive:reiryoku_condenser",
+    "datealive:empty_reiryoku_cell",
+    "datealive:condensed_reiryoku_cell"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "Orbital Launch Pad",
+      "check": "launch_pad",
+      "layers": [
+        [
+          "PPPPP",
+          "PPPPP",
+          "PPPPP",
+          "PPPPP",
+          "PPPPP",
+          "..L.."
+        ]
+      ],
+      "key": {
+        "P": "datealive:launch_pad",
+        "L": "datealive:launch_control",
+        ".": "minecraft:air"
+      },
+      "text": "A 5x5 square of Launch Pads right beside the Launch Control console, centred on it."
+    },
+    {
+      "type": "text",
+      "title": "Flying up",
+      "text": "1. **Fuel:** a **Reiryoku Condenser** turns full Reiryoku Containers and Empty Reiryoku Cells into **Condensed Reiryoku Cells** (on power).\n\n2. **Build:** put the parts into Launch Control: Shuttle Hull Plating, Flight Thrusters III, Heat Shield Tiles and a Shuttle Energy Core. **Design** switches between the one-seat **Ratatoskr Pod** and the three-seat **DEM Drop-Cruiser**. **Build** and it appears on the pad.\n\n3. **Charge and fuel** it on the pad: cells go in its cell slot.\n\n4. **Fly it yourself:** jump climbs, sprint dives. Past height {cfg:orbit.travel.launchAltitude} it burns cells and comes out in orbit. Fly down out of the field to go home. Everyone aboard comes too."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:launch_pad"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:launch_control"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:shuttle_hull_plating"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:heat_shield_tile"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:shuttle_energy_core"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reiryoku_condenser"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:empty_reiryoku_cell"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "The Settings Screen",
+  "icon": "minecraft:repeating_command_block",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**/datealive settings** opens it for everyone; only operators (and the host of a single-player world) can change anything.\n\n**Difficulty:** the presets, and for each category the preset's share, your adjustment and what that comes to. **Other mods:** what the server found, each player's power, and the compat and Tensura settings. **All settings:** every server setting by section, with a search box."
+    },
+    {
+      "type": "text",
+      "title": "Changing them",
+      "text": "Click a switch to flip it, a choice for the next one, anything else to type a new value (Enter saves, Escape cancels); ↺ puts it back. Hover for its comment, default and range. Changed settings are gold.\n\nThe server checks each change, saves it to the server file, and every player has it at once.\n\n**Commands** (operators): /datealive config get, set, reset and find; /datealive difficulty; /datealive compat."
+    }
+  ]
+}

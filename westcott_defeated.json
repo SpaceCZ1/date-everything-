@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:westcott_woken",
+  "display": {
+    "icon": {
+      "id": "datealive:sovereign_crystal"
+    },
+    "title": {
+      "translate": "advancements.datealive.westcott_defeated.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.westcott_defeated.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

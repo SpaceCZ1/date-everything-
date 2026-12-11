@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "datealive:block/reiryoku_condenser_top",
+    "side": "datealive:block/reiryoku_condenser_side",
+    "front": "datealive:block/reiryoku_condenser_front_on"
+  }
+}

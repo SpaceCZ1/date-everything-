@@ -1,0 +1,35 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:blank_formula"
+    },
+    "title": {
+      "translate": "advancements.datealive.blank_formula.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.blank_formula.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_blank": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "datealive:blank_formula"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got_blank"
+    ]
+  ]
+}

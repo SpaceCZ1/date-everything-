@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "line": "datealive:block/fluid_pipe",
+    "particle": "datealive:block/fluid_pipe"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#line",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#line",
+          "uv": [
+            0,
+            4,
+            4,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#line",
+          "uv": [
+            0,
+            4,
+            4,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#line",
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#line",
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

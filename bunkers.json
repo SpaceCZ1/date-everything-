@@ -1,0 +1,42 @@
+{
+  "title": "Bunker Kits",
+  "icon": "datealive:medium_bunker_kit",
+  "covers": [
+    "datealive:small_bunker_kit",
+    "datealive:medium_bunker_kit",
+    "datealive:large_bunker_kit",
+    "datealive:bunker_wall",
+    "datealive:bunker_glass"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A **Bunker Kit** builds a whole bunker at once around a Shelter Core.\n\n1. Right-click the ground with it where the door should be.\n\n2. Pick one of **eight designs** in the picker: underground or on the surface, one floor or two, shown floor by floor. Turn and move it.\n\n3. A **ghost preview** shows where it goes: blocks in the way in red, the protected space in cyan.\n\n4. **Build**, or sneak-right-click the same block. The kit is used up.\n\nA kit builds designs of its size or smaller. Each player may have {cfg:bunkers.build.maxPerPlayer} shelters."
+    },
+    {
+      "type": "text",
+      "title": "The designs",
+      "text": "**Small:** Foxhole, Storm Cellar, Pillbox. **Medium:** Blast Dome, Sunken Bunker. **Large:** Command Bunker, Deep Vault, Fortified Outpost. Data packs can add more.\n\nThe walls are **Bunker Wall** and **Bunker Glass**: explosions don't break them (the core pays instead), and anyone but their owner mines them slowly.\n\nGamerules: //bunkerKits//, //bunkerDamage//, //bunkerWalls//, //bunkerSieges//, //bunkerSelfRepair//."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:small_bunker_kit"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:medium_bunker_kit"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:large_bunker_kit"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:bunker_wall"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:bunker_glass"
+    }
+  ]
+}

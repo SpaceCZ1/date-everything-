@@ -1,0 +1,30 @@
+{
+  "title": "The Asteroid Field",
+  "icon": "datealive:exospheric_realizite_ore",
+  "unlock": "datealive:shuttle_built",
+  "hint": "Build a shuttle.",
+  "covers": [
+    "datealive:asteroid_rock",
+    "datealive:dense_asteroid_rock",
+    "datealive:exospheric_realizite_ore",
+    "datealive:raw_realizite",
+    "datealive:realizite_ingot",
+    "datealive:adeptus_grade_alloy",
+    "datealive:zero_g_monocrystal",
+    "datealive:monocrystal_shard"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Orbit is an asteroid field in endless night. **Rocky** asteroids hold iron and copper; **icy** ones packed and blue ice; **dense metallic** ones have **Exospheric Realizite** in their cores (diamond pickaxe); **hollow crystalline** ones are lined with **Zero-G Monocrystal**. Very rarely, a [[fissures|fissure]] sits on one.\n\n**Raw Realizite** blasts into **Realizite Ingots**. With steel and a circuit they make **Adeptus-Grade Alloy**.\n\n**Monocrystal** only forms in vacuum: mined, it gives **Monocrystal Shards**. A cluster placed anywhere else shatters."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:realizite_ingot_from_blasting_raw_realizite"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:adeptus_grade_alloy"
+    }
+  ]
+}

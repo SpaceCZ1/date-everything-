@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:shelter",
+  "display": {
+    "icon": {
+      "id": "datealive:small_bunker_kit"
+    },
+    "title": {
+      "translate": "advancements.datealive.bunker_built.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.bunker_built.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

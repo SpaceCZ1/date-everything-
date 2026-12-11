@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "datealive:sovereign_crystal"
+    },
+    {
+      "item": "datealive:spirit_ore"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "id": "datealive:omnipotent_sephira_catalyst",
+    "count": 1
+  }
+}

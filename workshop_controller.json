@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SCS",
+    "CDC",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "datealive:steel_block"
+    }
+  },
+  "result": {
+    "id": "datealive:workshop_controller",
+    "count": 1
+  }
+}

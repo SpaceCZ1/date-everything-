@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "datealive:lunar_regolith",
+    "datealive:lunar_mare_regolith"
+  ]
+}

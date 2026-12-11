@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "S S",
+    " S "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "datealive:empty_canister",
+    "count": 2
+  }
+}

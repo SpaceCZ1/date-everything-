@@ -1,0 +1,25 @@
+{
+  "title": "You: Gender and Body",
+  "icon": "minecraft:armor_stand",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Your first join** asks who you are: **Male**, **Female** or **Other** (Other picks a feminine or masculine body too). It decides how the mod speaks of you and how your model looks. Change it with **/datealive gender** (changing allowed: {cfg:gender.allowChange})."
+    },
+    {
+      "type": "text",
+      "title": "Your model",
+      "text": "**A feminine body** gets slim arms and a natural chest shape drawn from your skin. The **Shape** tab has eight sliders: Size, Separation, Height, Depth, Rotation, Bounce, Floppiness and Firmness.\n\n**A Spirit [[transforming|transformed]] is a girl** while it lasts ({cfg:gender.spiritsAreGirls})."
+    },
+    {
+      "type": "text",
+      "title": "Moving",
+      "text": "**It moves with you:** walking, jumping, landing, turning, a hit. Gravity settles it as you stand, crouch, swim or lie down. A chestplate shows it in its armor and holds it stiller; an Astral Dress, in its own cloth."
+    },
+    {
+      "type": "text",
+      "title": "Female Gender Mod",
+      "text": "**With the Female Gender Mod,** it draws your body instead, and its gender and yours stay the same (kept in step: {cfg:gender.femaleGenderMod}). Your sliders shape the Astral Dresses, and you for players without it."
+    }
+  ]
+}

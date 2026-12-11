@@ -1,0 +1,66 @@
+{
+  "title": "The Custom CR-Unit",
+  "icon": "datealive:custom_cr_unit_chestplate",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:zero_g_foundry",
+    "datealive:light_frame_plating",
+    "datealive:balanced_frame_plating",
+    "datealive:heavy_frame_plating",
+    "datealive:standard_reactor",
+    "datealive:overcharged_reactor",
+    "datealive:monocrystal_reactor",
+    "datealive:vector_thrusters",
+    "datealive:burst_thrusters",
+    "datealive:cruise_thrusters",
+    "datealive:lance_core",
+    "datealive:aegis_core",
+    "datealive:phantom_core",
+    "datealive:graviton_core",
+    "datealive:custom_cr_unit_helmet",
+    "datealive:custom_cr_unit_chestplate",
+    "datealive:custom_cr_unit_leggings",
+    "datealive:custom_cr_unit_boots"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "The top tier, designed by you. The **Zero-G Foundry** only works in [[orbit|orbit]] (gamerule //foundryAnywhere//). It makes the **parts** from what you carry:\n\n**Frame plating** (Light, Balanced, Heavy): armor, toughness, speed and Territory.\n\n**Reactors** (Standard, Overcharged, Monocrystal): bandwidth, heat and cooling.\n\n**Thrusters** (Vector, Burst, Cruise): flight speed and heat.\n\n**Realizer Cores** (Lance, Aegis, Phantom, Graviton), each needing a **DEM Data Core** from a [[derelicts|derelict]]."
+    },
+    {
+      "type": "text",
+      "title": "Design",
+      "text": "On the **Custom Suit** page you design each piece on a turnable picture of yourself: its parts, and its look (visor, crest, shoulders, emblem, back, knees, skirt, heels, toes; three colours from the 16 dyes). **Build** makes the piece; **Restyle** puts a new look on what you wear, free. Everyone sees your design.\n\nThe **core** gives the Wiring Suit one power on the quick wheel: the **Lance** (a piercing beam), the **Aegis Dome** (stops shots, pushes enemies out), the **Phantom Blink** (a short untouchable jump) or the **Graviton Well** (pulls, then slams). Gamerule //corePowers//."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:zero_g_foundry"
+    },
+    {
+      "type": "items",
+      "title": "Parts (1/2)",
+      "items": [
+        "datealive:light_frame_plating",
+        "datealive:balanced_frame_plating",
+        "datealive:heavy_frame_plating",
+        "datealive:standard_reactor",
+        "datealive:overcharged_reactor",
+        "datealive:monocrystal_reactor",
+        "datealive:vector_thrusters",
+        "datealive:burst_thrusters"
+      ]
+    },
+    {
+      "type": "items",
+      "title": "Parts (2/2)",
+      "items": [
+        "datealive:cruise_thrusters",
+        "datealive:lance_core",
+        "datealive:aegis_core",
+        "datealive:phantom_core",
+        "datealive:graviton_core"
+      ]
+    }
+  ]
+}

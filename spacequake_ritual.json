@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:fissure_extractor",
+  "display": {
+    "icon": {
+      "id": "datealive:blank_ritual"
+    },
+    "title": {
+      "translate": "advancements.datealive.spacequake_ritual.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.spacequake_ritual.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

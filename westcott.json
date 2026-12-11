@@ -1,0 +1,30 @@
+{
+  "title": "Isaac Westcott",
+  "icon": "datealive:sovereign_crystal",
+  "unlock": "datealive:moon_landing",
+  "hint": "Land on the Moon.",
+  "covers": [
+    "datealive:sovereign_crystal",
+    "datealive:zero_strain_adeptus_core",
+    "datealive:omnipotent_sephira_catalyst"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "The throne in DEM's [[lunar_ark|Hidden Lunar Ark]] isn't empty. Come within {cfg:westcott.wakeRange} blocks and **Isaac Westcott**, the Demon King Sovereign, rises with Beelzebub in his hand.\n\nHe fights in **three phases**, each quicker, with pages at range, ink blades up close and blinks, and waves of Nibelcol and corrupted Bandersnatches.\n\n**Beelzebub rewrites him** against the last kind of weapon that hurt him (blades, shots, spirit powers, explosions): that kind does only {cfg:westcott.counterPercent}%. **Switch weapons.**\n\nIf everyone leaves his arena, he goes back to his throne after {cfg:westcott.resetSeconds} seconds, whole."
+    },
+    {
+      "type": "text",
+      "title": "His fall",
+      "text": "Everyone who hurt him gets a **Sovereign Crystal**, once per player. Craft it into **one** gift and use it:\n\n**Zero-Strain Adeptus Core:** Neural Strain never builds in you again.\n\n**Omnipotent Sephira Catalyst:** overdraw no longer causes instability, and a **third** Spirit can join you through a second [[resonance|Resonance ritual]].\n\nOne win, one crystal: both gifts take two different winners. Gamerule //westcottFight//; operators have **/westcott**."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:zero_strain_adeptus_core"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:omnipotent_sephira_catalyst"
+    }
+  ]
+}

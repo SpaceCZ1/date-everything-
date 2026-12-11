@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "P",
+    "C"
+  ],
+  "key": {
+    "P": {
+      "item": "datealive:fluid_pipe"
+    },
+    "C": {
+      "item": "datealive:reactor_casing"
+    }
+  },
+  "result": {
+    "id": "datealive:reactor_coolant_port",
+    "count": 1
+  }
+}

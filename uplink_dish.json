@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "AMA",
+    "CQC",
+    "SBS"
+  ],
+  "key": {
+    "A": {
+      "item": "datealive:adeptus_grade_alloy"
+    },
+    "M": {
+      "item": "datealive:monocrystal_shard"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "Q": {
+      "item": "datealive:dem_data_core"
+    },
+    "S": {
+      "item": "datealive:steel_block"
+    },
+    "B": {
+      "item": "datealive:quantum_battery_cell"
+    }
+  },
+  "result": {
+    "id": "datealive:uplink_dish",
+    "count": 1
+  }
+}

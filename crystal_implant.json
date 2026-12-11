@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:implant_installed",
+  "display": {
+    "icon": {
+      "id": "datealive:lattice_cortex"
+    },
+    "title": {
+      "translate": "advancements.datealive.crystal_implant.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.crystal_implant.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

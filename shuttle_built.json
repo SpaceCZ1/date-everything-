@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:realizer_license",
+  "display": {
+    "icon": {
+      "id": "datealive:launch_control"
+    },
+    "title": {
+      "translate": "advancements.datealive.shuttle_built.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.shuttle_built.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "W",
+    "C"
+  ],
+  "key": {
+    "W": {
+      "item": "datealive:gold_cable"
+    },
+    "C": {
+      "item": "datealive:reactor_casing"
+    }
+  },
+  "result": {
+    "id": "datealive:reactor_power_port",
+    "count": 1
+  }
+}

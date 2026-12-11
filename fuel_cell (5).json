@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/fuel_cell",
+    "top": "datealive:block/fuel_cell_top",
+    "bottom": "datealive:block/fuel_cell_top"
+  }
+}

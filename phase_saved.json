@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:crystal_implant",
+  "display": {
+    "icon": {
+      "id": "datealive:phase_skin"
+    },
+    "title": {
+      "translate": "advancements.datealive.phase_saved.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.phase_saved.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

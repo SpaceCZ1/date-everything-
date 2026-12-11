@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "datealive:crystal_sandalphon"
+    },
+    "title": {
+      "translate": "advancements.datealive.root.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/pink_wool.png"
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "start"
+    ]
+  ]
+}

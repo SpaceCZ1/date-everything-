@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:dem_adeptus",
+  "display": {
+    "icon": {
+      "id": "datealive:laser_blade"
+    },
+    "title": {
+      "translate": "advancements.datealive.dem_named.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.dem_named.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

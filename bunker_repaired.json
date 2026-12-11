@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:bunker_built",
+  "display": {
+    "icon": {
+      "id": "datealive:steel_ingot"
+    },
+    "title": {
+      "translate": "advancements.datealive.bunker_repaired.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.bunker_repaired.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

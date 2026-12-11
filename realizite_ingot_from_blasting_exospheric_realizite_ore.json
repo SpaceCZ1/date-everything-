@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "datealive:exospheric_realizite_ore"
+  },
+  "result": {
+    "id": "datealive:realizite_ingot"
+  },
+  "experience": 1.5,
+  "cookingtime": 200
+}

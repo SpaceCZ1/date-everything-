@@ -1,0 +1,15 @@
+{
+  "title": "Other Mods",
+  "icon": "minecraft:redstone",
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Any mod's attributes** can count toward [[power_scaling|power]]: list them in //[compat] extraAttributes// as //namespace:attribute = weight//. Each point adds the weight to her multiplier, so //examplemod:max_mana = 0.001// makes 1,000 mana twice as strong. A player without the attribute is skipped; a line that can't be read shows in **/datealive compat**.\n\n**Settings screens:** with Configured installed, its screen lists all three settings files; without it, the Mods list's Config button opens NeoForge's."
+    },
+    {
+      "type": "text",
+      "title": "Bridges",
+      "text": "**For mod makers:** a mod with a power of its own plugs in with //Compat.register//: how strong a creature or player is, paying for Reiryoku, drawing attention, giving this mod's creatures something when they appear, and lines for /datealive compat. Every part is optional. If it ever breaks (another version of its mod), it's switched off and logged once, and the game goes on."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:implant_installed",
+  "display": {
+    "icon": {
+      "id": "datealive:synaptic_dampener"
+    },
+    "title": {
+      "translate": "advancements.datealive.neural_blackout.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.neural_blackout.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

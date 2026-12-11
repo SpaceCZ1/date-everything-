@@ -1,0 +1,80 @@
+{
+  "title": "The Fourteen Angels",
+  "icon": "datealive:michael_key",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Each Spirit starts with two skills and earns the rest on her [[spirit_tree|Spirit Tree]]. The **bold** one is her strongest. Each Angel also has [[angel_uses|uses]] outside a fight."
+    },
+    {
+      "type": "text",
+      "title": "Sandalphon",
+      "text": "Summon Sword, Energy Slash. Then **Halvanhelev**, the Final Sword: her throne rises and becomes a giant blade."
+    },
+    {
+      "type": "text",
+      "title": "Zafkiel",
+      "text": "Summon Pistol and Aleph (speed). Then the Musket and the twelve bullets of time, Bet to Yud Bet: slowing, stopping, rewinding, clones, and reading the past."
+    },
+    {
+      "type": "text",
+      "title": "Camael",
+      "text": "Summon Halberd, Camael (a fireball). Then Flame Pillar, and **Megiddo**: the halberd unfolds into a cannon."
+    },
+    {
+      "type": "text",
+      "title": "Zadkiel",
+      "text": "Summon Yoshinon (the rabbit you ride), Frost Wave. Then Ice Dome, and **Zadkiel**: a blizzard."
+    },
+    {
+      "type": "text",
+      "title": "Raphael",
+      "text": "Summon Lance, Wind Dash. Then Hurricane, and **El Shiryon**."
+    },
+    {
+      "type": "text",
+      "title": "Gabriel",
+      "text": "March and Solo, her songs. Then Rondo, Requiem, Symphony and **Fantasia**. Her organ rises behind you as she plays."
+    },
+    {
+      "type": "text",
+      "title": "Haniel",
+      "text": "Thousand-Pen (Morph), Mirror Shield. Then Kaleidoscope, which mimics another Spirit's skills, and **Fairy Tale**."
+    },
+    {
+      "type": "text",
+      "title": "Rasiel",
+      "text": "Omniscience (Reveal), Manifest. Then Future Entry, and **Future Scribe**. Her book floats open before you."
+    },
+    {
+      "type": "text",
+      "title": "Michael",
+      "text": "Summon Key, Lataib (Teleport). Then Segva (Seal), more Lataib, Jerez, Shifuru (the Awoken Halberd), and the **Zodiac Beam**."
+    },
+    {
+      "type": "text",
+      "title": "Metatron",
+      "text": "Summon Cannons, Shemesh. Then Magen (Shield), Mal'akh, Kadour and **Artelif**."
+    },
+    {
+      "type": "text",
+      "title": "Nahemah",
+      "text": "Summon Dark Sword, Dark Energy. Then **Paverschlev**."
+    },
+    {
+      "type": "text",
+      "title": "Satan",
+      "text": "Summon Dark Cannons, Despair Ray. Then **Extirpation**."
+    },
+    {
+      "type": "text",
+      "title": "Beelzebub",
+      "text": "Grimm Tale and Shadow Spawn, from a dark book. Every point she earns goes to upgrades."
+    },
+    {
+      "type": "text",
+      "title": "Lucifugus",
+      "text": "Summon Saber, Leo. Then the zodiac bullets, Cancer to **Sagittarius**."
+    }
+  ]
+}

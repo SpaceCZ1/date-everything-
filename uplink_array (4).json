@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/uplink_array"
+    },
+    "active=true": {
+      "model": "datealive:block/uplink_array_on"
+    }
+  }
+}

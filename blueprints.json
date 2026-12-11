@@ -1,0 +1,18 @@
+{
+  "title": "Fabricator Blueprints",
+  "icon": "datealive:fabricator_blueprint",
+  "covers": [
+    "datealive:fabricator_blueprint"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Tier II and III gear needs a **Fabricator Blueprint**. Two ways to get one:\n\n**Research it** in a [[formula_lab|Formula Lab]]: the arrows by the lab's title pick a blueprint instead of the Spirit Formula. It's researched on a **Blank Schematic** with its own materials and power. A tier III blueprint needs the tier II one it builds on in the lab's blueprint slot (it comes back).\n\n**Restore one** from a [[dem_ships|DEM wreck]]: a damaged blueprint mended in a [[restorer|Blueprint Restorer]] comes out with a **quality**, Common to Legendary, and what the Fabricator makes with it gets that bonus.\n\nAn [[uplink|Uplink Dish]] decrypts DEM Data Cores into blueprints too."
+    },
+    {
+      "type": "text",
+      "title": "Settings",
+      "text": "Gamerule //fabricatorBlueprints// off: nothing needs a blueprint. //directBlueprints// on: wrecks hold finished blueprints."
+    }
+  ]
+}

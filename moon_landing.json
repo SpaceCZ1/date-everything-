@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:lunar_booster",
+  "display": {
+    "icon": {
+      "id": "datealive:lunar_regolith"
+    },
+    "title": {
+      "translate": "advancements.datealive.moon_landing.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.moon_landing.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

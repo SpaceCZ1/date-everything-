@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "datealive:block/fabricator_addon_top",
+    "bottom": "datealive:block/fabricator_addon_top",
+    "side": "datealive:block/fabricator_reactor"
+  }
+}

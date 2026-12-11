@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "datealive:block/workshop_controller"
+    },
+    "facing=east": {
+      "model": "datealive:block/workshop_controller",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "datealive:block/workshop_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "datealive:block/workshop_controller",
+      "y": 270
+    }
+  }
+}

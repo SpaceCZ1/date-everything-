@@ -1,0 +1,25 @@
+{
+  "title": "Tensura: Reincarnated",
+  "icon": "minecraft:slime_ball",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Only with Tensura: Reincarnated installed (//[tensura]//, on: {cfg:tensura.enabled}).\n\n**Reiryoku is magicules** ({cfg:tensura.reiryokuIsMagicules}): 1 Reiryoku is {cfg:tensura.reiryokuToMagicules} of Tensura's magicules, and skills use them. This mod's bar is hidden; Tensura's menus say Reiryoku, not Magicule."
+    },
+    {
+      "type": "text",
+      "title": "A Spirit's magicules",
+      "text": "**Your Spirit's Reiryoku** raises your max magicules by as much ({cfg:tensura.spiritMagicules}), Shido's share too. A Spirit's 200 to 600 Reiryoku are 200,000 to 600,000 magicules: a Demon Lord's. Purified, you lose them. **Tensura refills them** (this mod's regen too: {cfg:tensura.ownRegen})."
+    },
+    {
+      "type": "text",
+      "title": "EP and power",
+      "text": "**EP is power:** max EP past {cfg:tensura.epBaseline} counts toward [[power_scaling|power]], by the square root (four times the EP: twice as strong). Your Spirit's magicules don't count.\n\n**True Demon Lords and True Heroes** draw the AST's and DEM's attention {cfg:tensura.demonLordAttention}% as fast."
+    },
+    {
+      "type": "text",
+      "title": "Its creatures",
+      "text": "**EP for this mod's creatures** as they appear: AST soldier {cfg:tensura.astEP}, Bandersnatch {cfg:tensura.bandersnatchEP}, Nibelcol {cfg:tensura.nibelcolEP}, Adeptus {cfg:tensura.adeptusEP}, Spirit {cfg:tensura.spiritEP}, Demon King {cfg:tensura.demonKingEP}, Westcott {cfg:tensura.westcottEP}.\n\n**Reiryoku your own?** Magicules pay what you're short ({cfg:tensura.magiculeBridge})."
+    }
+  ]
+}

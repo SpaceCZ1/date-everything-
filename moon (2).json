@@ -1,0 +1,10 @@
+{
+  "type": "datealive:moon",
+  "generator": {
+    "type": "datealive:lunar_surface",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "datealive:moon"
+    }
+  }
+}

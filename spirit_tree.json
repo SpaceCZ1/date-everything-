@@ -1,0 +1,15 @@
+{
+  "title": "The Spirit Tree",
+  "icon": "minecraft:oak_sapling",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Every Spirit power you have levels on its own: your own Spirit, a [[resonance|Resonance partner]], and each Spirit a Shido sealed. Using skills earns experience: {cfg:progression.leveling.xpPerCast} a cast, more for the Reiryoku they cost. Levels go to {cfg:progression.leveling.maxLevel}, with {cfg:progression.leveling.pointsPerLevel} point a level and an extra one every {cfg:progression.leveling.bonusPointEvery} levels.\n\n**The Spirit Tree** (quick wheel, or {key:datealive.spirit_tree}) has a tab for each power:\n\n**Upgrades:** Attack, Defense, Reiryoku Efficiency, Casting Speed, Reiryoku Capacity and Recovery, {cfg:progression.tree.maxRank} ranks each.\n\n**Skills:** each Spirit starts with {cfg:progression.tree.startingSkills}. The rest open in order with level and points; her strongest needs level {cfg:progression.tree.lastSkillLevel}."
+    },
+    {
+      "type": "text",
+      "title": "Settings",
+      "text": "With the gamerule //spiritProgression// off, every Spirit has everything at once.\n\nOperators have **/spirit info | level | xp | points | reset | calm**."
+    }
+  ]
+}

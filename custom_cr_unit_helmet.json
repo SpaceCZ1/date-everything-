@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "datealive:item/custom_cr_unit_helmet",
+    "layer1": "datealive:item/custom_cr_unit_helmet_trim",
+    "layer2": "datealive:item/custom_cr_unit_helmet_glow"
+  }
+}

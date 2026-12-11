@@ -1,0 +1,10 @@
+{
+  "type": "datealive:orbit",
+  "generator": {
+    "type": "datealive:asteroid_field",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "datealive:orbit"
+    }
+  }
+}

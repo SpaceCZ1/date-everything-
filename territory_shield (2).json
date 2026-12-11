@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/territory_shield"
+    },
+    "active=true": {
+      "model": "datealive:block/territory_shield_on"
+    }
+  }
+}

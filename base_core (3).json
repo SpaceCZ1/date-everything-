@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "datealive:block/base_core_front",
+    "side": "datealive:block/base_core_side",
+    "top": "datealive:block/base_core_top"
+  }
+}

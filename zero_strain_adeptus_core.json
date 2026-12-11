@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "datealive:sovereign_crystal"
+    },
+    {
+      "item": "datealive:realizer_circuit"
+    },
+    {
+      "item": "datealive:monocrystal_shard"
+    }
+  ],
+  "result": {
+    "id": "datealive:zero_strain_adeptus_core",
+    "count": 1
+  }
+}

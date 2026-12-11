@@ -1,0 +1,18 @@
+{
+  "title": "This Manual",
+  "icon": "datealive:ratatoskr_manual",
+  "covers": [
+    "datealive:ratatoskr_manual"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "The **Ratatoskr Manual** is handed to you the first time you join a world. Lost it? Craft another.\n\n**Finding things:** the search box on the contents page looks through titles, items and text. Gold words are [[manual|links]]: click one to jump there. Click an item picture to open the page about it. Backspace or **Back** goes to where you were.\n\n**Sneak and use the manual** while looking at one of the mod's blocks, and it opens that block's page.\n\n**Numbers in gold** come from the server's settings as they are now, so they're always right for the world you're playing. Key names are your own key bindings.\n\n**Locked pages** (shown as ???) open when you earn the advancement they need. The hint says what to do. An operator can switch the locks off: {cfg:manual.lockEntries}."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:ratatoskr_manual",
+      "text": "A book, a redstone dust and a copper ingot."
+    }
+  ]
+}

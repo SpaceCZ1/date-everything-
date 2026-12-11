@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "WWW",
+    "SCS",
+    "SIS"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:cyan_wool"
+    },
+    "S": {
+      "item": "datealive:steel_ingot"
+    },
+    "C": {
+      "item": "datealive:realizer_circuit"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "id": "datealive:neural_surgery_station",
+    "count": 1
+  }
+}

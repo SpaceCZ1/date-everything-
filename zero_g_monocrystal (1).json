@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "datealive:block/zero_g_monocrystal"
+    },
+    "facing=down": {
+      "model": "datealive:block/zero_g_monocrystal",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "datealive:block/zero_g_monocrystal",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "datealive:block/zero_g_monocrystal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "datealive:block/zero_g_monocrystal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "datealive:block/zero_g_monocrystal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

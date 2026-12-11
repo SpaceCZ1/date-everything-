@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:ship_loot",
+  "display": {
+    "icon": {
+      "id": "datealive:blueprint_restorer"
+    },
+    "title": {
+      "translate": "advancements.datealive.blueprint_restored.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.blueprint_restored.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

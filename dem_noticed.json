@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:first_seal",
+  "display": {
+    "icon": {
+      "id": "datealive:signal_scrambler"
+    },
+    "title": {
+      "translate": "advancements.datealive.dem_noticed.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.dem_noticed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

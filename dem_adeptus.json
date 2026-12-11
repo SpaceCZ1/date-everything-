@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:dem_raid_won",
+  "display": {
+    "icon": {
+      "id": "datealive:adeptus_insignia"
+    },
+    "title": {
+      "translate": "advancements.datealive.dem_adeptus.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.dem_adeptus.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

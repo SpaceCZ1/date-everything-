@@ -1,0 +1,35 @@
+{
+  "parent": "datealive:root",
+  "display": {
+    "icon": {
+      "id": "datealive:steel_ingot"
+    },
+    "title": {
+      "translate": "advancements.datealive.steel.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.steel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_steel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "datealive:steel_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got_steel"
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/geyser_vent_side",
+    "top": "datealive:block/geyser_vent_top",
+    "bottom": "datealive:block/geyser_vent_side"
+  }
+}

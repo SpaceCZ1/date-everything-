@@ -1,0 +1,48 @@
+{
+  "title": "Sephira Crystals",
+  "icon": "datealive:crystal_sandalphon",
+  "covers": [
+    "datealive:crystal_sandalphon",
+    "datealive:crystal_zafkiel",
+    "datealive:crystal_camael",
+    "datealive:crystal_zadkiel",
+    "datealive:crystal_raphael",
+    "datealive:crystal_gabriel",
+    "datealive:crystal_haniel",
+    "datealive:crystal_rasiel",
+    "datealive:crystal_michael",
+    "datealive:crystal_metatron"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "A **Sephira crystal** holds one Spirit's power. A Spirit who dies sometimes leaves hers behind. Use it (right-click) and you become a **Spirit** yourself: her Angel, her skills, her dress. A **Qlipha crystal** (from a Demon King) makes you that Demon King.\n\nYou must be human and not transformed. A [[sealing|Shido]] or a [[license|Wizard]] can't use one, and only so many players may hold a Spirit's power at once (gamerule //maxServerSpirits//).\n\nThe first time, you **choose your favorite item**: what another player must give you to win your heart, because other players can [[talking|talk]] to you, [[gifts|gift]] you, date you and seal you like any Spirit."
+    },
+    {
+      "type": "items",
+      "title": "The crystals (1/2)",
+      "items": [
+        "datealive:crystal_sandalphon",
+        "datealive:crystal_zafkiel",
+        "datealive:crystal_camael",
+        "datealive:crystal_zadkiel",
+        "datealive:crystal_raphael",
+        "datealive:crystal_gabriel",
+        "datealive:crystal_haniel",
+        "datealive:crystal_rasiel"
+      ]
+    },
+    {
+      "type": "items",
+      "title": "The crystals (2/2)",
+      "items": [
+        "datealive:crystal_michael",
+        "datealive:crystal_metatron",
+        "datealive:crystal_nahemah",
+        "datealive:crystal_satan",
+        "datealive:crystal_beelzebub",
+        "datealive:crystal_lucifugus"
+      ]
+    }
+  ]
+}

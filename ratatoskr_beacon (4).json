@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/ratatoskr_beacon"
+    },
+    "active=true": {
+      "model": "datealive:block/ratatoskr_beacon_on"
+    }
+  }
+}

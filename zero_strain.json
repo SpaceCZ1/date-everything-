@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:westcott_defeated",
+  "display": {
+    "icon": {
+      "id": "datealive:zero_strain_adeptus_core"
+    },
+    "title": {
+      "translate": "advancements.datealive.zero_strain.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.zero_strain.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

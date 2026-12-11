@@ -1,0 +1,15 @@
+{
+  "title": "The Settings Files",
+  "icon": "minecraft:paper",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Three files in the //config// folder:\n\n**The server file** (datealive-server.toml): the game's rules, well over a thousand of them. The server sends it to everyone who joins, so every window, tooltip and this manual show the server's numbers. A world can have its own copy in its //serverconfig// folder.\n\n**The common file** (datealive-common.toml): the AI's settings, with the API keys. It's never sent anywhere.\n\n**The client file** (datealive-client.toml): each player's own view: first-person Sandalphon, heavy attacks, screen shake, gun recoil.\n\nEach setting has its comment in the file. Operators can change the server file in game: see [[settings_screen|The Settings Screen]]."
+    },
+    {
+      "type": "text",
+      "title": "This manual",
+      "text": "In //[manual]//: **giveOnFirstJoin** ({cfg:manual.giveOnFirstJoin}): a new player gets this manual. **lockEntries** ({cfg:manual.lockEntries}): late-game pages stay locked until their advancement is earned."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "datealive:block/electrolyzer"
+    },
+    "active=false,facing=east": {
+      "model": "datealive:block/electrolyzer",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "datealive:block/electrolyzer",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "datealive:block/electrolyzer",
+      "y": 270
+    },
+    "active=true,facing=north": {
+      "model": "datealive:block/electrolyzer_on"
+    },
+    "active=true,facing=east": {
+      "model": "datealive:block/electrolyzer_on",
+      "y": 90
+    },
+    "active=true,facing=south": {
+      "model": "datealive:block/electrolyzer_on",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "datealive:block/electrolyzer_on",
+      "y": 270
+    }
+  }
+}

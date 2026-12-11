@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "datealive:realizite_ingot"
+    },
+    {
+      "item": "datealive:realizite_ingot"
+    },
+    {
+      "item": "datealive:steel_ingot"
+    },
+    {
+      "item": "datealive:steel_ingot"
+    },
+    {
+      "item": "datealive:realizer_circuit"
+    }
+  ],
+  "result": {
+    "id": "datealive:adeptus_grade_alloy",
+    "count": 2
+  }
+}

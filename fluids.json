@@ -1,0 +1,32 @@
+{
+  "title": "Pipes, Tanks and Pumps",
+  "icon": "datealive:fluid_tank",
+  "covers": [
+    "datealive:fluid_pipe",
+    "datealive:reinforced_fluid_pipe",
+    "datealive:fluid_tank",
+    "datealive:electric_pump"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "**Fluid Pipes** ({cfg:power.cables.pipe} mB a tick) and **Reinforced Fluid Pipes** ({cfg:power.cables.reinforcedPipe}) carry water to machines.\n\nAn **Electric Pump** next to water draws it on power and pushes it into the pipes and tanks around it. A **Fluid Tank** stores it; buckets fill and empty it.\n\nEvery machine that takes water also takes it from a bucket, a pump or a tank beside it."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fluid_pipe"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:reinforced_fluid_pipe"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fluid_tank"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:electric_pump"
+    }
+  ]
+}

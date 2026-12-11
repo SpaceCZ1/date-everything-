@@ -1,0 +1,28 @@
+{
+  "parent": "datealive:moon_landing",
+  "display": {
+    "icon": {
+      "id": "datealive:ratatoskr_beacon"
+    },
+    "title": {
+      "translate": "advancements.datealive.ratatoskr_beacon.title"
+    },
+    "description": {
+      "translate": "advancements.datealive.ratatoskr_beacon.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

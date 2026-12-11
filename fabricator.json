@@ -1,0 +1,76 @@
+{
+  "title": "CR-Unit Fabricator",
+  "icon": "datealive:ast_fabricator_block",
+  "covers": [
+    "datealive:ast_fabricator_block",
+    "datealive:fabricator_calibrator",
+    "datealive:fabricator_forge",
+    "datealive:fabricator_reactor",
+    "datealive:fabricator_arm",
+    "datealive:realizer_circuit",
+    "datealive:blank_schematic"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "The platform",
+      "check": "fabricator",
+      "layers": [
+        [
+          "RIR",
+          "III",
+          "RIR"
+        ],
+        [
+          "KFM",
+          "AXA",
+          "..."
+        ]
+      ],
+      "key": {
+        "R": "minecraft:redstone_block",
+        "I": "minecraft:iron_block",
+        "X": "datealive:ast_fabricator_block",
+        "K": "datealive:fabricator_calibrator",
+        "F": "datealive:fabricator_forge",
+        "M": "datealive:fabricator_reactor",
+        "A": "datealive:fabricator_arm",
+        ".": "minecraft:air"
+      },
+      "text": "A 3x3 platform: iron blocks, redstone blocks in the corners. Add-ons go on any of the eight spots around the Fabricator."
+    },
+    {
+      "type": "text",
+      "title": "Add-ons",
+      "text": "**Realizer Calibrator:** Realizer gear: the License, modules, coils.\n\n**Precision Forge:** tier II and III gear.\n\n**Mana Reactor:** tier III gear (with the Forge).\n\n**Assembly Arm:** each crafts {cfg:fabricator.armSpeedPercent}% faster for the same power; {cfg:fabricator.maxArms} count.\n\n**The window:** the 9x9 grid shows what each slot needs. The arrows step through its recipes. **Fill** lays the pattern from your inventory, **Clear** gives the grid back. Tier II and III need a [[blueprints|Fabricator Blueprint]] in its slot. It runs on power ([[power_basics|FE]]) and holds {cfg:fabricator.energyCapacity} FE."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:ast_fabricator_block"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fabricator_calibrator"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fabricator_forge"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fabricator_reactor"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:fabricator_arm"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:realizer_circuit"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:blank_schematic"
+    }
+  ]
+}

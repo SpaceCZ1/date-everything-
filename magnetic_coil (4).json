@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "datealive:block/magnetic_coil",
+    "top": "datealive:block/magnetic_coil_top",
+    "bottom": "datealive:block/magnetic_coil_top"
+  }
+}

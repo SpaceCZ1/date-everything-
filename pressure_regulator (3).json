@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "datealive:block/pressure_regulator"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Becoming a Wizard",
+  "icon": "datealive:realizer_license",
+  "covers": [
+    "datealive:realizer_license"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "Build a [[fabricator|CR-Unit Fabricator]] with a **Realizer Calibrator** beside it, make a **Realizer License**, and use it. You're a **Wizard**.\n\n**One road or the other.** A player with a Spirit's power, a Resonance partner or sealed Spirits can't take a License; a Wizard can't use a crystal or seal a Spirit. To switch, **resign** from the Wizard Tree (it asks twice). Your level and tree are kept for a later License with {cfg:wizard.resignKeepsProgress} on.\n\n**The AST don't raid Wizards:** you're one of theirs.\n\nFor a Wizard, the quick wheel's hub has **Loadout** and the **Wizard Tree**, and your techniques go around it."
+    },
+    {
+      "type": "text",
+      "title": "Settings",
+      "text": "Gamerules: //realizerLicenses//, //wizardProgression// (off: every level's bandwidth, technique and upgrade at once), //wizardXpMultiplier//, //realizerHeat//, //wizardFlight//.\n\nOperators have **/wizard info | license | resign | level | xp | points | reset | cool**."
+    }
+  ]
+}

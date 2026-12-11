@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/orbital_relay"
+    },
+    "active=true": {
+      "model": "datealive:block/orbital_relay_on"
+    }
+  }
+}

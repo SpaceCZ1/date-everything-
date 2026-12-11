@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "datealive:block/electric_pump"
+    },
+    "active=true": {
+      "model": "datealive:block/electric_pump"
+    }
+  }
+}

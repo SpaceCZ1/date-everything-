@@ -1,0 +1,59 @@
+{
+  "title": "Formula Lab",
+  "icon": "datealive:formula_lab_console",
+  "covers": [
+    "datealive:formula_lab_console",
+    "datealive:formula_lab_casing",
+    "datealive:blank_formula",
+    "datealive:formula_blueprint"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "The lab",
+      "check": "formula_lab",
+      "layers": [
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        [
+          "CGC",
+          "G.G",
+          "CKC"
+        ],
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ]
+      ],
+      "key": {
+        "C": "datealive:formula_lab_casing",
+        "G": "minecraft:glass",
+        "K": "datealive:formula_lab_console",
+        ".": "minecraft:air"
+      },
+      "text": "A 3x3x3 cube of Lab Casing behind the console, with a glass window in the middle of each other side and an empty chamber inside."
+    },
+    {
+      "type": "text",
+      "title": "Research",
+      "text": "**Spirit Formulas** are researched, not crafted. Find a **Blank Formula** (village chests {cfg:research.loot.villageBlankChance}%, ruins {cfg:research.loot.ruinsBlankChance}%, old archives {cfg:research.loot.archivesBlankChance}%) and a **Formula Blueprint** (rarer; you keep it).\n\nPut in the Blank Formula, the blueprint and the materials, press **Research**, and keep the Reiryoku needle inside the drifting band until the formula is written. A failure costs the materials; the formula and blueprint come back.\n\nEach research takes {cfg:research.energyCost} FE, into the console or any casing.\n\nThe arrows by the title switch to [[blueprints|Fabricator Blueprints]]."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:formula_lab_console"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:formula_lab_casing"
+    },
+    {
+      "type": "text",
+      "title": "Settings",
+      "text": "Gamerules: //formulaResearch//, //formulaLoot//, //researchMinigame// (off: a research just takes time), //researchDifficulty//."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "datealive:item/reiryoku_container_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "datealive:fill": 0.25
+      },
+      "model": "datealive:item/reiryoku_container_1"
+    },
+    {
+      "predicate": {
+        "datealive:fill": 0.5
+      },
+      "model": "datealive:item/reiryoku_container_2"
+    },
+    {
+      "predicate": {
+        "datealive:fill": 0.75
+      },
+      "model": "datealive:item/reiryoku_container_3"
+    },
+    {
+      "predicate": {
+        "datealive:fill": 1.0
+      },
+      "model": "datealive:item/reiryoku_container_4"
+    }
+  ]
+}

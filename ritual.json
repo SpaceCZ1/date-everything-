@@ -1,0 +1,44 @@
+{
+  "title": "The Spacequake Ritual",
+  "icon": "datealive:blank_ritual",
+  "covers": [
+    "datealive:blank_ritual",
+    "datealive:spirit_formula"
+  ],
+  "pages": [
+    {
+      "type": "multiblock",
+      "title": "The circle",
+      "check": "ritual",
+      "layers": [
+        [
+          "F.F.F",
+          ".....",
+          "F.R.F",
+          ".....",
+          "F.F.F"
+        ]
+      ],
+      "key": {
+        "R": "datealive:blank_ritual",
+        "F": "datealive:reiryoku_container",
+        ".": "minecraft:air"
+      },
+      "text": "A Blank Ritual, and {cfg:ritual.containers} full Reiryoku Containers two blocks out: straight out and diagonally."
+    },
+    {
+      "type": "text",
+      "title": "Calling the storm",
+      "text": "1. Right-click the circle with an empty hand: it says how many full containers it has and marks the spots.\n\n2. Use a **Spirit Formula** on it. The containers come back to you empty, the formula is used up, and the circle lights.\n\n3. {cfg:spacequakes.countdownSeconds} seconds later the spacequake strikes there: a crater of radius {cfg:spacequakes.craterRadius}, a Spirit, and an AST squad of {cfg:spacequakes.astSquadSize}.\n\nIt won't start with another player within {cfg:ritual.clearRadius} blocks, or within {cfg:ritual.cooldownMinutes} minutes of your last. **Break the lit circle** in time to call it off."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:blank_ritual"
+    },
+    {
+      "type": "text",
+      "title": "The Spirit Formula",
+      "text": "Spirit Formulas are researched from a **Blank Formula** in a [[formula_lab|Formula Lab]]. On its own, a formula does nothing."
+    }
+  ]
+}

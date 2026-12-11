@@ -1,0 +1,32 @@
+{
+  "title": "The Moon",
+  "icon": "datealive:adeptus_lunar_booster",
+  "unlock": "datealive:orbit_reached",
+  "hint": "Reach orbit.",
+  "covers": [
+    "datealive:adeptus_lunar_booster",
+    "datealive:ratatoskr_beacon",
+    "datealive:lunar_regolith",
+    "datealive:lunar_mare_regolith",
+    "datealive:lunar_rock"
+  ],
+  "pages": [
+    {
+      "type": "text",
+      "text": "1. Craft an **Adeptus Lunar Booster** and use it on your shuttle.\n\n2. In orbit, fly up past {cfg:moon.moonTravel.leaveOrbitY}. The shuttle burns its cells and the booster.\n\n3. You land at a quarter of your orbit coordinates, and you're told where DEM's Ark lies.\n\nPlace a **Ratatoskr Beacon** on the Moon, and later trips need no booster and land above it.\n\n**Going home:** climb past {cfg:moon.moonTravel.returnY} on the Moon: back to orbit, always, no fuel needed."
+    },
+    {
+      "type": "text",
+      "title": "On the Moon",
+      "text": "Pale regolith and dark maria, craters, no ores and no metals. Always day under a black sky. Low gravity (a fifth: huge jumps, slow falls) and no air, as in orbit. Crashed DEM ships with guards and crates.\n\nGamerules: //moonTravel//, //moonLowGravity//, //moonVacuum//."
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:adeptus_lunar_booster"
+    },
+    {
+      "type": "recipe",
+      "id": "datealive:ratatoskr_beacon"
+    }
+  ]
+}

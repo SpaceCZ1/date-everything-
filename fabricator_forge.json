@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SBS",
+    "BFB",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "datealive:steel_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "result": {
+    "id": "datealive:fabricator_forge",
+    "count": 1
+  }
+}
